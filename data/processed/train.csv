@@ -1,0 +1,25 @@
+id,text,category,language,urgency,dataset_type
+SYNTH-ROA-004,पुलिया टूट जाने के कारण 4 गांवों का संपर्क कट गया है। एम्बुलेंस भी गांव में नहीं आ पा रही है।,Road / Infrastructure,hindi,Critical,SYNTHETIC DEMONSTRATION DATA
+SYNTH-RAT-010,अंत्योदय अन्न योजना के अंतर्गत मिलने वाला खाद्यान्न 2 माह से बंद है।,Ration,hindi,High,SYNTHETIC DEMONSTRATION DATA
+SYNTH-PEN-012,Vridhavastha pension ka paisa bank me credit nahi hua h do mahine se.,Pension,hinglish,Low,SYNTHETIC DEMONSTRATION DATA
+SYNTH-RAT-007,कोटेदार घटतौली करता है। 5 किलो प्रति यूनिट की जगह केवल 4 किलो राशन देता है।,Ration,hindi,Medium,SYNTHETIC DEMONSTRATION DATA
+SYNTH-ROA-005,"Street lights on sector road not functioning for 3 months, leading to theft and safety hazards at night.",Road / Infrastructure,english,Medium,SYNTHETIC DEMONSTRATION DATA
+SYNTH-PEN-010,पेंशन खाते में आधार लिंक होने के बावजूद पिछले 4 किस्तों का भुगतान नहीं हुआ है।,Pension,hindi,Medium,SYNTHETIC DEMONSTRATION DATA
+SYNTH-ROA-009,"Hamare muhalle ki road kharab hai, bachhe school nahi ja pa rahe hain.",Road / Infrastructure,hinglish,Medium,SYNTHETIC DEMONSTRATION DATA
+SYNTH-PEN-004,दिव्यांग पेंशन का पैसा 3 माह से रुका हुआ है। जीवनयापन में भारी संकट है।,Pension,hindi,High,SYNTHETIC DEMONSTRATION DATA
+SYNTH-PEN-007,"वृद्धा पेंशन योजना के तहत नया आवेदन पत्र जमा किया था, 7 महीने बीत जाने पर भी कोई कार्रवाई नहीं हुई।",Pension,hindi,Medium,SYNTHETIC DEMONSTRATION DATA
+SYNTH-PEN-002,My widow pension has been stopped for the last 4 months without any notice. I am facing severe financial crisis.,Pension,english,High,SYNTHETIC DEMONSTRATION DATA
+SYNTH-RAT-002,The local fair price shop dealer is refusing to distribute monthly ration quota to BPL cardholders.,Ration,english,High,SYNTHETIC DEMONSTRATION DATA
+SYNTH-RAT-011,Fair price dealer charges extra money for free government ration distribution.,Ration,english,Medium,SYNTHETIC DEMONSTRATION DATA
+SYNTH-ROA-007,ग्राम पंचायत में कच्ची सड़क के निर्माण का कार्य अधूरा छोड़ दिया गया है। ठेकेदार काम नहीं कर रहा।,Road / Infrastructure,hindi,Medium,SYNTHETIC DEMONSTRATION DATA
+SYNTH-PEN-006,Pichle 8 mahine se pension ki kist nahi mili h. Mera kyc bhi complete hai fir bhi paisa nahi aa rha.,Pension,hinglish,High,SYNTHETIC DEMONSTRATION DATA
+SYNTH-ROA-003,Gaon ki mukhya sadak toot gayi h. Barish ke karan gande pani ka jal-jamaav ho rha hai aur nikalna mushkil h.,Road / Infrastructure,hinglish,Medium,SYNTHETIC DEMONSTRATION DATA
+SYNTH-PEN-009,Hamari vidhwa pension account me nahi aayi hai. Kripya pension department ko forward karein.,Pension,hinglish,Medium,SYNTHETIC DEMONSTRATION DATA
+SYNTH-PEN-001,मेरी वृद्धावस्था पेंशन पिछले 6 महीने से बैंक खाते में नहीं आ रही है। कृपया सहायता करें।,Pension,hindi,High,SYNTHETIC DEMONSTRATION DATA
+SYNTH-ROA-008,Drainage overflow has destroyed the newly paved road in Ward 12. Urgent maintenance required.,Road / Infrastructure,english,High,SYNTHETIC DEMONSTRATION DATA
+SYNTH-ROA-001,"गांव की मुख्य सड़क पर भारी गड्ढे हो गए हैं, जिससे आए दिन दुर्घटनाएं हो रही हैं। मरम्मत की सख्त जरूरत है।",Road / Infrastructure,hindi,High,SYNTHETIC DEMONSTRATION DATA
+SYNTH-RAT-001,राशन डीलर पिछले 3 महीने से गेहूं और चावल नहीं दे रहा है और अभद्र व्यवहार करता है।,Ration,hindi,High,SYNTHETIC DEMONSTRATION DATA
+SYNTH-RAT-004,"राशन कार्ड में नए सदस्य का नाम जोड़ने के लिए 6 महीने पहले आवेदन दिया था, अभी तक नाम नहीं जुड़ा।",Ration,hindi,Medium,SYNTHETIC DEMONSTRATION DATA
+SYNTH-RAT-009,Hamare gaon ke kotedar ne anaj dene se mana kar diya hai. Kripya janch karein.,Ration,hinglish,High,SYNTHETIC DEMONSTRATION DATA
+SYNTH-ROA-002,The main connecting road between the village and district hospital is severely damaged and waterlogged.,Road / Infrastructure,english,High,SYNTHETIC DEMONSTRATION DATA
+SYNTH-RAT-005,Severe food grain shortage in our village. Ration shop has remained closed for 2 consecutive weeks.,Ration,english,High,SYNTHETIC DEMONSTRATION DATA

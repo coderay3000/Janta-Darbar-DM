@@ -1,0 +1,5 @@
+id,text,category,language,urgency,dataset_type
+SYNTH-ROA-011,Potholes on school road pose severe risk to children and elderly pedestrians.,Road / Infrastructure,english,High,SYNTHETIC DEMONSTRATION DATA
+SYNTH-RAT-006,"Ration card cancel ho gaya bina kisi warning ke. Ghar me koi kamane wala nahi hai, khane ka sankat hai.",Ration,hinglish,Critical,SYNTHETIC DEMONSTRATION DATA
+SYNTH-PEN-005,Application for disability pension approval has been pending at block office for 1 year.,Pension,english,Medium,SYNTHETIC DEMONSTRATION DATA
+SYNTH-PEN-003,Meri dadi ki vridha pension pichle 5 mahine se nahi aayi hai. Bank wale bol rahe hain ki department se release nahi hui.,Pension,hinglish,High,SYNTHETIC DEMONSTRATION DATA

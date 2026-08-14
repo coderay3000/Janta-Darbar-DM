@@ -1,0 +1,9 @@
+id,text,category,language,urgency,dataset_type
+SYNTH-RAT-008,Ration card was not renewed under NFSA. Family with small children facing hunger crisis.,Ration,english,Critical,SYNTHETIC DEMONSTRATION DATA
+SYNTH-ROA-012,Sadak par kharanja ukhad gaya hai aur gali me pani bhara rahta hai.,Road / Infrastructure,hinglish,Low,SYNTHETIC DEMONSTRATION DATA
+SYNTH-PEN-011,Old age pension was abruptly stopped after bank merger. Kindly verify account status and resume pension.,Pension,english,Medium,SYNTHETIC DEMONSTRATION DATA
+SYNTH-RAT-012,"Ration card banwane ke liye online apply kiya tha 4 mahine pehle, abhi tak card generate nahi hua.",Ration,hinglish,Low,SYNTHETIC DEMONSTRATION DATA
+SYNTH-PEN-008,Elderly father age 82 has not received old age pension for 6 months. Need urgent resolution.,Pension,english,High,SYNTHETIC DEMONSTRATION DATA
+SYNTH-ROA-006,Sadak par bade bade khadde hone se kal ek bike wale ka accident ho gaya. PWD vibhag dhyan nahi de raha.,Road / Infrastructure,hinglish,Critical,SYNTHETIC DEMONSTRATION DATA
+SYNTH-RAT-003,Dealer ration nahi de raha h. Bolta hai ki server down hai aur fingerprint match nahi ho raha.,Ration,hinglish,Medium,SYNTHETIC DEMONSTRATION DATA
+SYNTH-ROA-010,नेशनल हाईवे से गांव को जोड़ने वाली संपर्क सड़क पूरी तरह से धंस गई है। आवागमन ठप है।,Road / Infrastructure,hindi,Critical,SYNTHETIC DEMONSTRATION DATA

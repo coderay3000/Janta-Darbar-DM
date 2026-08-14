@@ -1,0 +1,290 @@
+[
+  {
+    "id": "SYNTH-PEN-001",
+    "text": "मेरी वृद्धावस्था पेंशन पिछले 6 महीने से बैंक खाते में नहीं आ रही है। कृपया सहायता करें।",
+    "category": "Pension",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-PEN-002",
+    "text": "My widow pension has been stopped for the last 4 months without any notice. I am facing severe financial crisis.",
+    "category": "Pension",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-PEN-003",
+    "text": "Meri dadi ki vridha pension pichle 5 mahine se nahi aayi hai. Bank wale bol rahe hain ki department se release nahi hui.",
+    "category": "Pension",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-PEN-004",
+    "text": "दिव्यांग पेंशन का पैसा 3 माह से रुका हुआ है। जीवनयापन में भारी संकट है।",
+    "category": "Pension",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-PEN-005",
+    "text": "Application for disability pension approval has been pending at block office for 1 year.",
+    "category": "Pension",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-PEN-006",
+    "text": "Pichle 8 mahine se pension ki kist nahi mili h. Mera kyc bhi complete hai fir bhi paisa nahi aa rha.",
+    "category": "Pension",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-PEN-007",
+    "text": "वृद्धा पेंशन योजना के तहत नया आवेदन पत्र जमा किया था, 7 महीने बीत जाने पर भी कोई कार्रवाई नहीं हुई।",
+    "category": "Pension",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-PEN-008",
+    "text": "Elderly father age 82 has not received old age pension for 6 months. Need urgent resolution.",
+    "category": "Pension",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-PEN-009",
+    "text": "Hamari vidhwa pension account me nahi aayi hai. Kripya pension department ko forward karein.",
+    "category": "Pension",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-PEN-010",
+    "text": "पेंशन खाते में आधार लिंक होने के बावजूद पिछले 4 किस्तों का भुगतान नहीं हुआ है।",
+    "category": "Pension",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-PEN-011",
+    "text": "Old age pension was abruptly stopped after bank merger. Kindly verify account status and resume pension.",
+    "category": "Pension",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-PEN-012",
+    "text": "Vridhavastha pension ka paisa bank me credit nahi hua h do mahine se.",
+    "category": "Pension",
+    "language": "hinglish",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-RAT-001",
+    "text": "राशन डीलर पिछले 3 महीने से गेहूं और चावल नहीं दे रहा है और अभद्र व्यवहार करता है।",
+    "category": "Ration",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-RAT-002",
+    "text": "The local fair price shop dealer is refusing to distribute monthly ration quota to BPL cardholders.",
+    "category": "Ration",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-RAT-003",
+    "text": "Dealer ration nahi de raha h. Bolta hai ki server down hai aur fingerprint match nahi ho raha.",
+    "category": "Ration",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-RAT-004",
+    "text": "राशन कार्ड में नए सदस्य का नाम जोड़ने के लिए 6 महीने पहले आवेदन दिया था, अभी तक नाम नहीं जुड़ा।",
+    "category": "Ration",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-RAT-005",
+    "text": "Severe food grain shortage in our village. Ration shop has remained closed for 2 consecutive weeks.",
+    "category": "Ration",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-RAT-006",
+    "text": "Ration card cancel ho gaya bina kisi warning ke. Ghar me koi kamane wala nahi hai, khane ka sankat hai.",
+    "category": "Ration",
+    "language": "hinglish",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-RAT-007",
+    "text": "कोटेदार घटतौली करता है। 5 किलो प्रति यूनिट की जगह केवल 4 किलो राशन देता है।",
+    "category": "Ration",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-RAT-008",
+    "text": "Ration card was not renewed under NFSA. Family with small children facing hunger crisis.",
+    "category": "Ration",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-RAT-009",
+    "text": "Hamare gaon ke kotedar ne anaj dene se mana kar diya hai. Kripya janch karein.",
+    "category": "Ration",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-RAT-010",
+    "text": "अंत्योदय अन्न योजना के अंतर्गत मिलने वाला खाद्यान्न 2 माह से बंद है।",
+    "category": "Ration",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-RAT-011",
+    "text": "Fair price dealer charges extra money for free government ration distribution.",
+    "category": "Ration",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-RAT-012",
+    "text": "Ration card banwane ke liye online apply kiya tha 4 mahine pehle, abhi tak card generate nahi hua.",
+    "category": "Ration",
+    "language": "hinglish",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-ROA-001",
+    "text": "गांव की मुख्य सड़क पर भारी गड्ढे हो गए हैं, जिससे आए दिन दुर्घटनाएं हो रही हैं। मरम्मत की सख्त जरूरत है।",
+    "category": "Road / Infrastructure",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-ROA-002",
+    "text": "The main connecting road between the village and district hospital is severely damaged and waterlogged.",
+    "category": "Road / Infrastructure",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-ROA-003",
+    "text": "Gaon ki mukhya sadak toot gayi h. Barish ke karan gande pani ka jal-jamaav ho rha hai aur nikalna mushkil h.",
+    "category": "Road / Infrastructure",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-ROA-004",
+    "text": "पुलिया टूट जाने के कारण 4 गांवों का संपर्क कट गया है। एम्बुलेंस भी गांव में नहीं आ पा रही है।",
+    "category": "Road / Infrastructure",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-ROA-005",
+    "text": "Street lights on sector road not functioning for 3 months, leading to theft and safety hazards at night.",
+    "category": "Road / Infrastructure",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-ROA-006",
+    "text": "Sadak par bade bade khadde hone se kal ek bike wale ka accident ho gaya. PWD vibhag dhyan nahi de raha.",
+    "category": "Road / Infrastructure",
+    "language": "hinglish",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-ROA-007",
+    "text": "ग्राम पंचायत में कच्ची सड़क के निर्माण का कार्य अधूरा छोड़ दिया गया है। ठेकेदार काम नहीं कर रहा।",
+    "category": "Road / Infrastructure",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-ROA-008",
+    "text": "Drainage overflow has destroyed the newly paved road in Ward 12. Urgent maintenance required.",
+    "category": "Road / Infrastructure",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-ROA-009",
+    "text": "Hamare muhalle ki road kharab hai, bachhe school nahi ja pa rahe hain.",
+    "category": "Road / Infrastructure",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-ROA-010",
+    "text": "नेशनल हाईवे से गांव को जोड़ने वाली संपर्क सड़क पूरी तरह से धंस गई है। आवागमन ठप है।",
+    "category": "Road / Infrastructure",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-ROA-011",
+    "text": "Potholes on school road pose severe risk to children and elderly pedestrians.",
+    "category": "Road / Infrastructure",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  },
+  {
+    "id": "SYNTH-ROA-012",
+    "text": "Sadak par kharanja ukhad gaya hai aur gali me pani bhara rahta hai.",
+    "category": "Road / Infrastructure",
+    "language": "hinglish",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+  }
+]
