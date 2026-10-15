@@ -2,289 +2,2705 @@
   {
     "id": "SYNTH-PEN-001",
     "text": "मेरी वृद्धावस्था पेंशन पिछले 6 महीने से बैंक खाते में नहीं आ रही है। कृपया सहायता करें।",
-    "category": "Pension",
+    "category": "Pension / Social Welfare",
     "language": "hindi",
     "urgency": "High",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-PEN-002",
-    "text": "My widow pension has been stopped for the last 4 months without any notice. I am facing severe financial crisis.",
-    "category": "Pension",
+    "text": "My widow pension has been stopped for the last 4 months without any notice. Facing severe financial crisis.",
+    "category": "Pension / Social Welfare",
     "language": "english",
     "urgency": "High",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-PEN-003",
-    "text": "Meri dadi ki vridha pension pichle 5 mahine se nahi aayi hai. Bank wale bol rahe hain ki department se release nahi hui.",
-    "category": "Pension",
+    "text": "Meri dadi ki vridha pension pichle 5 mahine se nahi aayi hai bank wale bol rahe hain ki department se release nahi hui.",
+    "category": "Pension / Social Welfare",
     "language": "hinglish",
     "urgency": "High",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-PEN-004",
     "text": "दिव्यांग पेंशन का पैसा 3 माह से रुका हुआ है। जीवनयापन में भारी संकट है।",
-    "category": "Pension",
+    "category": "Pension / Social Welfare",
     "language": "hindi",
     "urgency": "High",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-PEN-005",
     "text": "Application for disability pension approval has been pending at block office for 1 year.",
-    "category": "Pension",
+    "category": "Pension / Social Welfare",
     "language": "english",
     "urgency": "Medium",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-PEN-006",
     "text": "Pichle 8 mahine se pension ki kist nahi mili h. Mera kyc bhi complete hai fir bhi paisa nahi aa rha.",
-    "category": "Pension",
+    "category": "Pension / Social Welfare",
     "language": "hinglish",
     "urgency": "High",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-PEN-007",
     "text": "वृद्धा पेंशन योजना के तहत नया आवेदन पत्र जमा किया था, 7 महीने बीत जाने पर भी कोई कार्रवाई नहीं हुई।",
-    "category": "Pension",
+    "category": "Pension / Social Welfare",
     "language": "hindi",
     "urgency": "Medium",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-PEN-008",
     "text": "Elderly father age 82 has not received old age pension for 6 months. Need urgent resolution.",
-    "category": "Pension",
+    "category": "Pension / Social Welfare",
     "language": "english",
     "urgency": "High",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-PEN-009",
-    "text": "Hamari vidhwa pension account me nahi aayi hai. Kripya pension department ko forward karein.",
-    "category": "Pension",
+    "text": "Vidhwa pension sanction hone ke baad bhi account me paise transfer nahi ho rahe hain.",
+    "category": "Pension / Social Welfare",
     "language": "hinglish",
     "urgency": "Medium",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-PEN-010",
-    "text": "पेंशन खाते में आधार लिंक होने के बावजूद पिछले 4 किस्तों का भुगतान नहीं हुआ है।",
-    "category": "Pension",
+    "text": "समाज कल्याण विभाग द्वारा पेंशन पोर्टल पर आधार लिंक होने के बाद भी पेंशन रोक दी गई है।",
+    "category": "Pension / Social Welfare",
     "language": "hindi",
     "urgency": "Medium",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-PEN-011",
-    "text": "Old age pension was abruptly stopped after bank merger. Kindly verify account status and resume pension.",
-    "category": "Pension",
+    "text": "Pension verification form submitted to DSWO office twice but status still shows unverified.",
+    "category": "Pension / Social Welfare",
     "language": "english",
     "urgency": "Medium",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-PEN-012",
-    "text": "Vridhavastha pension ka paisa bank me credit nahi hua h do mahine se.",
-    "category": "Pension",
+    "text": "Hamari maa ki family pension band ho gayi hai pichle 3 month se kripya check karwayein.",
+    "category": "Pension / Social Welfare",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-PEN-013",
+    "text": "दिव्यांग प्रमाण पत्र होने के बावजूद समाज कल्याण अधिकारी पेंशन स्वीकृत नहीं कर रहे हैं।",
+    "category": "Pension / Social Welfare",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-PEN-014",
+    "text": "Old age pension beneficiary list removed my grandmother name without physical verification.",
+    "category": "Pension / Social Welfare",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-PEN-015",
+    "text": "विधवा पेंशन की नई सूची में नाम नहीं आया है ब्लॉक के चक्कर लगा रहे हैं।",
+    "category": "Pension / Social Welfare",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-PEN-016",
+    "text": "Mother is 75 years old and living alone, old age pension stopped due to biometric mismatch.",
+    "category": "Pension / Social Welfare",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-PEN-017",
+    "text": "Pension aavedan tehsil me reject kar diya bina kisi valid reason ke.",
+    "category": "Pension / Social Welfare",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-PEN-018",
+    "text": "पेंशनर की मृत्यु के बाद पारिवारिक पेंशन शुरू करने का आवेदन 8 महीने से अटका हुआ है।",
+    "category": "Pension / Social Welfare",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-PEN-019",
+    "text": "Physically handicapped pension stopped without giving any show cause notice.",
+    "category": "Pension / Social Welfare",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-PEN-020",
+    "text": "Vridhavastha pension ka dbt status failed dikha raha hai bank branch me.",
+    "category": "Pension / Social Welfare",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-PEN-021",
+    "text": "बुजुर्गों की पेंशन समय पर न मिलने से दवाइयों का खर्च चलाना असंभव हो रहा है।",
+    "category": "Pension / Social Welfare",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-PEN-022",
+    "text": "Social welfare department helpline not answering calls regarding delayed pension installments.",
+    "category": "Pension / Social Welfare",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-PEN-023",
+    "text": "Kripya vridha pension portal par aadhar kyc update karwane me sahayata karein.",
+    "category": "Pension / Social Welfare",
     "language": "hinglish",
     "urgency": "Low",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-PEN-024",
+    "text": "दिव्यांग ट्राइसाइकिल और पेंशन दोनों के लिए आवेदन किया था लेकिन कोई सुनवाई नहीं हुई।",
+    "category": "Pension / Social Welfare",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-PEN-025",
+    "text": "Pension amount of Rs 1000 deducted without explanation from monthly account credit.",
+    "category": "Pension / Social Welfare",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-PEN-026",
+    "text": "Pichle saal se vidhwa pension apply kiya hua hai koi tracking number nahi mila.",
+    "category": "Pension / Social Welfare",
+    "language": "hinglish",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-RAT-001",
-    "text": "राशन डीलर पिछले 3 महीने से गेहूं और चावल नहीं दे रहा है और अभद्र व्यवहार करता है।",
-    "category": "Ration",
+    "text": "राशन डीलर राशन देने से मना कर रहा है और खाद्यान्न वितरण में घटतौली कर रहा है।",
+    "category": "Ration / Food Supply",
     "language": "hindi",
     "urgency": "High",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-RAT-002",
-    "text": "The local fair price shop dealer is refusing to distribute monthly ration quota to BPL cardholders.",
-    "category": "Ration",
+    "text": "Fair price shop dealer is not distributing wheat and rice under NFSA quota.",
+    "category": "Ration / Food Supply",
     "language": "english",
     "urgency": "High",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-RAT-003",
-    "text": "Dealer ration nahi de raha h. Bolta hai ki server down hai aur fingerprint match nahi ho raha.",
-    "category": "Ration",
+    "text": "Kotedar anaj dene se mana kar raha hai aur bolta hai biometric machine kharab hai.",
+    "category": "Ration / Food Supply",
     "language": "hinglish",
-    "urgency": "Medium",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-RAT-004",
-    "text": "राशन कार्ड में नए सदस्य का नाम जोड़ने के लिए 6 महीने पहले आवेदन दिया था, अभी तक नाम नहीं जुड़ा।",
-    "category": "Ration",
+    "text": "राशन कार्ड में नए परिवार के सदस्यों का नाम जोड़ने का आवेदन 6 महीने से लंबित है।",
+    "category": "Ration / Food Supply",
     "language": "hindi",
     "urgency": "Medium",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-RAT-005",
-    "text": "Severe food grain shortage in our village. Ration shop has remained closed for 2 consecutive weeks.",
-    "category": "Ration",
+    "text": "Ration dealer is charging extra money for free government ration and abusing beneficiaries.",
+    "category": "Ration / Food Supply",
     "language": "english",
     "urgency": "High",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-RAT-006",
-    "text": "Ration card cancel ho gaya bina kisi warning ke. Ghar me koi kamane wala nahi hai, khane ka sankat hai.",
-    "category": "Ration",
+    "text": "Antyodaya card par pichle do mahine ka chawal aur gehun nahi mila dealer black marketing kar raha hai.",
+    "category": "Ration / Food Supply",
     "language": "hinglish",
-    "urgency": "Critical",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-RAT-007",
-    "text": "कोटेदार घटतौली करता है। 5 किलो प्रति यूनिट की जगह केवल 4 किलो राशन देता है।",
-    "category": "Ration",
+    "text": "कोटेदार प्रति यूनिट 1 किलो अनाज काट कर देता है और विरोध करने पर राशन बंद करने की धमकी देता है।",
+    "category": "Ration / Food Supply",
     "language": "hindi",
-    "urgency": "Medium",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-RAT-008",
-    "text": "Ration card was not renewed under NFSA. Family with small children facing hunger crisis.",
-    "category": "Ration",
+    "text": "BPL ration card surrendered for correction but new digital ration card has not been issued by supply office.",
+    "category": "Ration / Food Supply",
     "language": "english",
-    "urgency": "Critical",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-RAT-009",
-    "text": "Hamare gaon ke kotedar ne anaj dene se mana kar diya hai. Kripya janch karein.",
-    "category": "Ration",
+    "text": "Ration card list se humara naam bina kisi notice ke kaat diya gaya hai hum behad gareeb hain.",
+    "category": "Ration / Food Supply",
     "language": "hinglish",
     "urgency": "High",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-RAT-010",
-    "text": "अंत्योदय अन्न योजना के अंतर्गत मिलने वाला खाद्यान्न 2 माह से बंद है।",
-    "category": "Ration",
+    "text": "खाद्य एवं रसद विभाग के कोटेदार द्वारा पात्र गृहस्थी योजना का पूरा राशन नहीं दिया जा रहा है।",
+    "category": "Ration / Food Supply",
     "language": "hindi",
     "urgency": "High",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-RAT-011",
-    "text": "Fair price dealer charges extra money for free government ration distribution.",
-    "category": "Ration",
+    "text": "E-POS machine server failure has prevented our entire village from taking monthly ration.",
+    "category": "Ration / Food Supply",
     "language": "english",
     "urgency": "Medium",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-RAT-012",
-    "text": "Ration card banwane ke liye online apply kiya tha 4 mahine pehle, abhi tak card generate nahi hua.",
-    "category": "Ration",
+    "text": "Mera ration card transfer hona tha dusre gaon me 4 mahine ho gaye supply inspector koi sunwai nahi kar raha.",
+    "category": "Ration / Food Supply",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-RAT-013",
+    "text": "खाद्य आपूर्ति अधिकारी को शिकायत करने के बाद भी कोटेदार के खिलाफ कोई जांच नहीं हुई।",
+    "category": "Ration / Food Supply",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-RAT-014",
+    "text": "Free grain distribution scheme ration sold to private market by ration dealer illegally.",
+    "category": "Ration / Food Supply",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-RAT-015",
+    "text": "राशन की दुकान महीने में केवल दो दिन खुलती है और ज्यादातर समय बंद रहती है।",
+    "category": "Ration / Food Supply",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-RAT-016",
+    "text": "Fair price ration shop dealer indulging in underweight delivery and mixing stones in rice.",
+    "category": "Ration / Food Supply",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-RAT-017",
+    "text": "Ration card me aadhar link nahi ho raha hai OTP nahi aa raha dealer anaj nahi de raha.",
+    "category": "Ration / Food Supply",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-RAT-018",
+    "text": "अंत्योदय अन्न योजना के तहत मिलने वाली 35 किलो खाद्यान्न सामग्री में से 5 किलो काट लिया जाता है।",
+    "category": "Ration / Food Supply",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-RAT-019",
+    "text": "Biometric fingerprint sensor rejecting elderly citizen fingers so ration denied continuously.",
+    "category": "Ration / Food Supply",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-RAT-020",
+    "text": "Kotedar bolta hai ki tumhara ration surrender ho chuka hai portal par active dikh raha hai.",
+    "category": "Ration / Food Supply",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-RAT-021",
+    "text": "सरकारी सस्ते गल्ले की दुकान पर मिट्टी का तेल और चीनी कई महीनों से नहीं बांटी गई है।",
+    "category": "Ration / Food Supply",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-RAT-022",
+    "text": "Ration quota for the month of September not provided citing stock shortage at godown.",
+    "category": "Ration / Food Supply",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-RAT-023",
+    "text": "Naya ration card banwane ke liye online form bhara tha supply office me verify nahi ho raha.",
+    "category": "Ration / Food Supply",
     "language": "hinglish",
     "urgency": "Low",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-RAT-024",
+    "text": "गरीब परिवार भुखमरी के कगार पर है क्योंकि कोटेदार तीन महीने से राशन नहीं दे रहा है।",
+    "category": "Ration / Food Supply",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-RAT-025",
+    "text": "Supply inspector taking commission from ration shop dealers to ignore underweight complaints.",
+    "category": "Ration / Food Supply",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-RAT-026",
+    "text": "Kotedar rashan dene me badtameezi karta hai aur mahilao se abhadra vyavhar karta hai.",
+    "category": "Ration / Food Supply",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-ROA-001",
-    "text": "गांव की मुख्य सड़क पर भारी गड्ढे हो गए हैं, जिससे आए दिन दुर्घटनाएं हो रही हैं। मरम्मत की सख्त जरूरत है।",
+    "text": "गांव की मुख्य सड़क पूरी तरह टूट गई है और बड़े-बड़े गड्ढे हो गए हैं, आवागमन बाधित है।",
     "category": "Road / Infrastructure",
     "language": "hindi",
     "urgency": "High",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-ROA-002",
-    "text": "The main connecting road between the village and district hospital is severely damaged and waterlogged.",
+    "text": "Village main connecting road to town is severely damaged with deep potholes and waterlogging.",
     "category": "Road / Infrastructure",
     "language": "english",
     "urgency": "High",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-ROA-003",
-    "text": "Gaon ki mukhya sadak toot gayi h. Barish ke karan gande pani ka jal-jamaav ho rha hai aur nikalna mushkil h.",
+    "text": "Gaon ki sadak kharab hai barish me kichad aur paani bhar jata hai gaadi nikalna mushkil hai.",
     "category": "Road / Infrastructure",
     "language": "hinglish",
     "urgency": "Medium",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-ROA-004",
-    "text": "पुलिया टूट जाने के कारण 4 गांवों का संपर्क कट गया है। एम्बुलेंस भी गांव में नहीं आ पा रही है।",
+    "text": "पुलिया क्षतिग्रस्त होने से 3 गांवों का संपर्क कट गया है और एम्बुलेंस नहीं आ पा रही है।",
     "category": "Road / Infrastructure",
     "language": "hindi",
     "urgency": "Critical",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-ROA-005",
-    "text": "Street lights on sector road not functioning for 3 months, leading to theft and safety hazards at night.",
+    "text": "Bridge culvert collapsed due to heavy rainfall cutting off road connectivity to the district hospital.",
     "category": "Road / Infrastructure",
     "language": "english",
-    "urgency": "Medium",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-ROA-006",
-    "text": "Sadak par bade bade khadde hone se kal ek bike wale ka accident ho gaya. PWD vibhag dhyan nahi de raha.",
+    "text": "Sadak par pulia toot gayi hai durghatna ka khatra bana hua hai kripya jaldi banwayein.",
     "category": "Road / Infrastructure",
     "language": "hinglish",
     "urgency": "Critical",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-ROA-007",
-    "text": "ग्राम पंचायत में कच्ची सड़क के निर्माण का कार्य अधूरा छोड़ दिया गया है। ठेकेदार काम नहीं कर रहा।",
+    "text": "लोक निर्माण विभाग (PWD) द्वारा सड़क का डामरीकरण अधूरा छोड़ दिया गया है और ठेकेदार भाग गया है।",
     "category": "Road / Infrastructure",
     "language": "hindi",
     "urgency": "Medium",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-ROA-008",
-    "text": "Drainage overflow has destroyed the newly paved road in Ward 12. Urgent maintenance required.",
+    "text": "Streetlights on the main road are broken for 5 months making the area unsafe at night.",
     "category": "Road / Infrastructure",
     "language": "english",
-    "urgency": "High",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-ROA-009",
-    "text": "Hamare muhalle ki road kharab hai, bachhe school nahi ja pa rahe hain.",
+    "text": "PWD road construction quality is very poor and road broke within one month of construction.",
     "category": "Road / Infrastructure",
-    "language": "hinglish",
+    "language": "english",
     "urgency": "Medium",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-ROA-010",
-    "text": "नेशनल हाईवे से गांव को जोड़ने वाली संपर्क सड़क पूरी तरह से धंस गई है। आवागमन ठप है।",
+    "text": "सड़क पर नाली का गंदा पानी बह रहा है और पैदल चलना भी दूभर हो गया है।",
     "category": "Road / Infrastructure",
     "language": "hindi",
-    "urgency": "Critical",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-ROA-011",
-    "text": "Potholes on school road pose severe risk to children and elderly pedestrians.",
+    "text": "Underpass road is completely submerged in water during monsoon stopping traffic.",
     "category": "Road / Infrastructure",
     "language": "english",
     "urgency": "High",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   },
   {
     "id": "SYNTH-ROA-012",
-    "text": "Sadak par kharanja ukhad gaya hai aur gali me pani bhara rahta hai.",
+    "text": "Colony ki link road par cement concrete ka kaam 2 saal se ruka hua hai.",
     "category": "Road / Infrastructure",
     "language": "hinglish",
     "urgency": "Low",
-    "dataset_type": "SYNTHETIC DEMONSTRATION DATA"
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ROA-013",
+    "text": "राष्ट्रीय राजमार्ग से जोड़ने वाले बाईपास पर गड्ढों के कारण आए दिन सड़क दुर्घटनाएं हो रही हैं।",
+    "category": "Road / Infrastructure",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ROA-014",
+    "text": "Dangerous sinkhole opened up in middle of highway near village entrance.",
+    "category": "Road / Infrastructure",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ROA-015",
+    "text": "प्रधानमंत्री ग्राम सड़क योजना (PMGSY) के तहत बनी सड़क में घटिया गिट्टी और तारकोल का उपयोग किया गया।",
+    "category": "Road / Infrastructure",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ROA-016",
+    "text": "Heavy rain washed away asphalt layer creating two-feet deep ditches on district road.",
+    "category": "Road / Infrastructure",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ROA-017",
+    "text": "Raste par khadde hone ki wajah se school van palatne se bachi turant repair karwayein.",
+    "category": "Road / Infrastructure",
+    "language": "hinglish",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ROA-018",
+    "text": "पैदल चलने वाले फुटपाथ पर दुकानदारों ने अतिक्रमण कर लिया है जिससे सड़क पर जाम लग रहा है।",
+    "category": "Road / Infrastructure",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ROA-019",
+    "text": "Flyover expansion joint broken causing dangerous vibrations to passing motor vehicles.",
+    "category": "Road / Infrastructure",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ROA-020",
+    "text": "Pulia ki railing toot chuki hai raat me andhere me gaadi girne ka bada khatra hai.",
+    "category": "Road / Infrastructure",
+    "language": "hinglish",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ROA-021",
+    "text": "गांव के संपर्क मार्ग पर रेलवे क्रॉसिंग पर अंडरपास में हमेशा 3 फीट पानी भरा रहता है।",
+    "category": "Road / Infrastructure",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ROA-022",
+    "text": "Pedestrian footpath completely encroached forcing commuters onto heavy traffic carriage way.",
+    "category": "Road / Infrastructure",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ROA-023",
+    "text": "Sadak ke kinare mitti dhasne se rasta sankra ho gaya hai badi gaadi nahi nikal sakti.",
+    "category": "Road / Infrastructure",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ROA-024",
+    "text": "सड़क पर पड़े मलबे और निर्माण सामग्री को कई महीनों से नहीं हटाया गया है।",
+    "category": "Road / Infrastructure",
+    "language": "hindi",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ROA-025",
+    "text": "Toll plaza road condition is extremely dilapidated despite collecting toll tax.",
+    "category": "Road / Infrastructure",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ROA-026",
+    "text": "Gaon ke raste par kharanja ukhaad diya gaya hai naya sadak nirman shuru nahi hua.",
+    "category": "Road / Infrastructure",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-001",
+    "text": "गांव का ट्रांसफार्मर जल गया है और पिछले 10 दिनों से पूरे गांव में अंधेरा छाया हुआ है।",
+    "category": "Electricity",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-002",
+    "text": "Main distribution transformer in our locality burnt out. No power supply for over a week.",
+    "category": "Electricity",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-003",
+    "text": "Gaon ka transformer phuk gaya hai pichle ek hafte se bijli nahi aa rahi hai.",
+    "category": "Electricity",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-004",
+    "text": "बिजली विभाग ने गलत और अत्यधिक बिल भेज दिया है, 15000 रुपये का बिल आया है जबकि खपत बहुत कम है।",
+    "category": "Electricity",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-005",
+    "text": "Frequent unannounced power cuts and severe low voltage damaging electrical appliances and tubewells.",
+    "category": "Electricity",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-006",
+    "text": "Bijli ka bill galat aaya hai meter reading se zyada bill bhej diya electricity board ne.",
+    "category": "Electricity",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-007",
+    "text": "सड़क पर बिजली का नंगा तार झूल रहा है, कभी भी कोई बड़ा हादसा और करंट लगने का खतरा हो सकता है।",
+    "category": "Electricity",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-008",
+    "text": "Live high tension electric wire hanging dangerously low over the village street posing death hazard.",
+    "category": "Electricity",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-009",
+    "text": "Nanga bijli ka taar raste par latak raha hai current lagne ka bahut bada risk hai turant theek karwayein.",
+    "category": "Electricity",
+    "language": "hinglish",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-010",
+    "text": "नया बिजली मीटर लगवाने के लिए 6 महीने पहले फीस जमा की थी लेकिन अभी तक मीटर नहीं लगाया गया।",
+    "category": "Electricity",
+    "language": "hindi",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-011",
+    "text": "Electricity supply disrupted continuously for 18 hours daily affecting students exam preparation.",
+    "category": "Electricity",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-012",
+    "text": "Bijli vibhag ke line man aur SDO complaint karne par phone nahi uthate.",
+    "category": "Electricity",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-013",
+    "text": "बिजली के खंभे टेढ़े हो गए हैं और आंधी-तूफान में कभी भी गिर सकते हैं।",
+    "category": "Electricity",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-014",
+    "text": "High voltage surge destroyed domestic appliances in entire block due to neutral wire snap.",
+    "category": "Electricity",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-015",
+    "text": "विद्युत उपकेंद्र (सब-स्टेशन) पर ऑपरेटर ड्यूटी पर नहीं रहते जिससे रोस्टर के अनुसार आपूर्ति नहीं मिलती।",
+    "category": "Electricity",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-016",
+    "text": "Faulty digital electric meter running abnormally fast resulting in inflated billing amounts.",
+    "category": "Electricity",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-017",
+    "text": "Hamare gaon me 11 kv line ka insulator blast ho gaya hai light band padi hai.",
+    "category": "Electricity",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-018",
+    "text": "खेत की सिंचाई के लिए कृषि कनेक्शन का आवेदन विद्युत वितरण खंड में 1 साल से धूल फांक रहा है।",
+    "category": "Electricity",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-019",
+    "text": "Phase missing in electricity supply preventing borewell pumps and motors from functioning.",
+    "category": "Electricity",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-020",
+    "text": "Smart meter me balance deduct hone ke baad bhi power supply resume nahi hui.",
+    "category": "Electricity",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-021",
+    "text": "बिजली का खंभा बीच सड़क पर लगा हुआ है जिससे दुर्घटना का खतरा है, इसे किनारे शिफ्ट किया जाए।",
+    "category": "Electricity",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-022",
+    "text": "Electricity line spark caused minor fire near hay stack line staff did not arrive.",
+    "category": "Electricity",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-023",
+    "text": "Substation par helpline number hamesha busy ya switch off aata hai complaint darj nahi hoti.",
+    "category": "Electricity",
+    "language": "hinglish",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-024",
+    "text": "बिजली के लटकते तारों से टकराकर गाय की करंट लगने से मौत हो गई, तुरंत तार ऊंचा कराएं।",
+    "category": "Electricity",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-025",
+    "text": "Overloaded transformer catching fire repeatedly during peak summer load.",
+    "category": "Electricity",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-ELE-026",
+    "text": "Bijli meter fast chal raha hai testing karwane ki darkhwast hai.",
+    "category": "Electricity",
+    "language": "hinglish",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-001",
+    "text": "पाइपलाइन में गंदा और बदबूदार पानी आ रहा है, दूषित जल पीने से लोग बीमार पड़ रहे हैं।",
+    "category": "Water Supply",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-002",
+    "text": "Contaminated, muddy tap water supplied by municipal body posing severe health hazard to residents.",
+    "category": "Water Supply",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-003",
+    "text": "Nal me ganda aur badboodar paani aa raha hai peene layak paani bilkul nahi hai.",
+    "category": "Water Supply",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-004",
+    "text": "गांव का सरकारी हैंडपंप पिछले 4 महीने से खराब पड़ा है, पीने के पानी का भारी संकट हो गया है।",
+    "category": "Water Supply",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-005",
+    "text": "Drinking water pipeline ruptured on main street causing massive water wastage and zero water pressure.",
+    "category": "Water Supply",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-006",
+    "text": "Hamare mohalle me water supply band hai pichle 5 din se jal nigam koi sunwai nahi kar raha.",
+    "category": "Water Supply",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-007",
+    "text": "जल संस्थान द्वारा जलापूर्ति केवल 15 मिनट के लिए की जाती है और प्रेशर इतना कम है कि पानी नहीं भर पाते।",
+    "category": "Water Supply",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-008",
+    "text": "Government tubewell motor burnt out, entire village forced to fetch water from 2 km away.",
+    "category": "Water Supply",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-009",
+    "text": "Pani ki pipe line toot gayi hai sadak par pani beh raha hai aur gharo me supply nahi aa rahi.",
+    "category": "Water Supply",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-010",
+    "text": "पेयजल योजना की टंकी का निर्माण 2 साल से अधूरा है और ग्रामीणों को पानी नहीं मिल पा रहा है।",
+    "category": "Water Supply",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-011",
+    "text": "No municipal water tanker sent despite repeated complaints during extreme summer water crisis.",
+    "category": "Water Supply",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-012",
+    "text": "Borewell connection approval is pending at water board office for eight months.",
+    "category": "Water Supply",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-013",
+    "text": "क्लोरीन की अत्यधिक मात्रा अथवा गंदे सीवर का पानी पीने के पाइप में मिल रहा है।",
+    "category": "Water Supply",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-014",
+    "text": "Submersible pump installed in government primary school broke down leaving kids without drinking water.",
+    "category": "Water Supply",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-015",
+    "text": "हर घर जल योजना के तहत पाइप बिछाए गए लेकिन नल में आज तक पानी की एक बूंद नहीं आई।",
+    "category": "Water Supply",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-016",
+    "text": "Drinking water supply valve broken resulting in total cut off to ward number 12.",
+    "category": "Water Supply",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-017",
+    "text": "Jal nigam tanker supply nahi bhej raha mohalle me peene ke paani ke liye lafda ho raha hai.",
+    "category": "Water Supply",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-018",
+    "text": "सार्वजनिक नलों में लीकेज के कारण हजारों लीटर स्वच्छ पेयजल सड़क पर बर्बाद हो रहा है।",
+    "category": "Water Supply",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-019",
+    "text": "Severe water salinity and high fluoride content in tubewell water causing health ailments in village.",
+    "category": "Water Supply",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-020",
+    "text": "Pani ki nayi pipeline dalne ke liye rasta khod diya par connection nahi joda gaya.",
+    "category": "Water Supply",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-021",
+    "text": "पानी की मोटर खराब होने से पानी की टंकी सूखी पड़ी है, तीन दिन से जलापूर्ति ठप है।",
+    "category": "Water Supply",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-022",
+    "text": "Drinking water pipeline crossing sewage nullah has corroded causing severe contamination risk.",
+    "category": "Water Supply",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-023",
+    "text": "Nal connection lene ke liye security deposit jama kar diya par meter aur pipe nahi lagaya.",
+    "category": "Water Supply",
+    "language": "hinglish",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-024",
+    "text": "दूषित पानी पीने से बस्ती के 10 बच्चे उल्टी-दस्त से पीड़ित होकर अस्पताल में भर्ती हैं।",
+    "category": "Water Supply",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-025",
+    "text": "Water department junior engineer demanding illegal fees to restore disconnected pipeline.",
+    "category": "Water Supply",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-WAT-026",
+    "text": "Boring machine gaon me aayi thi par adhoora kaam chhodkar chali gayi paani nahi nikla.",
+    "category": "Water Supply",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-001",
+    "text": "नालियां चोक हो गई हैं और गंदा सीवर का पानी सड़कों पर बह रहा है, बदबू से सांस लेना मुश्किल है।",
+    "category": "Sanitation",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-002",
+    "text": "Open drainage lines completely choked and overflowing on public road causing mosquito breeding and stench.",
+    "category": "Sanitation",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-003",
+    "text": "Mohalle ki naali jaam ho gayi hai ganda paani sadak par bhar raha hai kachra koi saaf nahi kar rha.",
+    "category": "Sanitation",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-004",
+    "text": "मोहल्ले में कूड़े का बड़ा ढेर लगा हुआ है, नगर निगम की गाड़ी हफ्तों से सफाई करने नहीं आ रही है।",
+    "category": "Sanitation",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-005",
+    "text": "Garbage dump not cleared for three weeks by municipal sanitation department leading to epidemic outbreak fear.",
+    "category": "Sanitation",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-006",
+    "text": "Kachra uthane wali gaadi nahi aati safai karmi dhyan nahi dete poore mohalle me gandagi pheli hai.",
+    "category": "Sanitation",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-007",
+    "text": "सामुदायिक शौचालय में अत्यधिक गंदगी है, पानी की व्यवस्था नहीं है और दरवाजा टूटा हुआ है।",
+    "category": "Sanitation",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-008",
+    "text": "Sewer line blockage causing sewage backflow into residential houses and streets.",
+    "category": "Sanitation",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-009",
+    "text": "Public toilets under Swachh Bharat Mission are locked and abandoned without water or cleaning.",
+    "category": "Sanitation",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-010",
+    "text": "सफाई कर्मचारी नियमित रूप से नहीं आते और सफाई के नाम पर अवैध वसूली की मांग करते हैं।",
+    "category": "Sanitation",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-011",
+    "text": "Drains have not been cleaned before monsoon causing massive foul smell and disease risk.",
+    "category": "Sanitation",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-012",
+    "text": "Nagar palika safai inspector ko baar baar shikayat ki par koi safai abhiyaan nahi chalaya gaya.",
+    "category": "Sanitation",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-013",
+    "text": "अस्पताल के बाहर खुले में बायोमेडिकल कचरा फेंका जा रहा है जिससे गंभीर संक्रमण फैल सकता है।",
+    "category": "Sanitation",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-014",
+    "text": "Dead cattle left rotting on public street for two days with no action from municipal authorities.",
+    "category": "Sanitation",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-015",
+    "text": "गांव में नालियों का निकास न होने से गंदा पानी घरों के आगे जमा होकर तालाब बन गया है।",
+    "category": "Sanitation",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-016",
+    "text": "Sanitary workers refuse to clean sewer chamber without private cash payment.",
+    "category": "Sanitation",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-017",
+    "text": "Gali me kachre ka dher laga hai dengue aur malaria ka khatra badh raha hai kripya dawai chhidkwayein.",
+    "category": "Sanitation",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-018",
+    "text": "मलेरिया और डेंगू की रोकथाम के लिए एंटी-लार्वा और कीटनाशक छिड़काव नहीं कराया गया है।",
+    "category": "Sanitation",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-019",
+    "text": "Illegal dumping of chemical waste into municipal storm water drain producing toxic fumes.",
+    "category": "Sanitation",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-020",
+    "text": "Community toilet flush tank broken and water tap missing for several months.",
+    "category": "Sanitation",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-021",
+    "text": "Safai karmchari mahine me ek baar bhi jhadoo lagane nahi aate haazri register me sign kar lete hain.",
+    "category": "Sanitation",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-022",
+    "text": "कब्रिस्तान और श्मशान घाट के पास कचरा डंप किया जा रहा है जिससे धार्मिक भावनाएं आहत हो रही हैं।",
+    "category": "Sanitation",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-023",
+    "text": "Municipal dustbins broken and overflowing on main market crossing.",
+    "category": "Sanitation",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-024",
+    "text": "Nagar nigam door to door garbage collection van charge lene ke baad bhi kachra nahi uthati.",
+    "category": "Sanitation",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-025",
+    "text": "सीवर की मैनहोल का ढक्कन टूटा हुआ है जिसमें गिरकर राहगीर घायल हो रहे हैं।",
+    "category": "Sanitation",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-SAN-026",
+    "text": "Sanitation supervisor demanding bribes from shopkeepers for clearing roadside waste.",
+    "category": "Sanitation",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-001",
+    "text": "प्राथमिक स्वास्थ्य केंद्र (PHC) पर डॉक्टर समय पर नहीं आते और दवाइयां बाहर से खरीदने को कहा जाता है।",
+    "category": "Healthcare",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-002",
+    "text": "Government hospital doctors are absent and patients are forced to purchase medicines from outside private shops.",
+    "category": "Healthcare",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-003",
+    "text": "Sarkari hospital me doctor nahi milte aur free dawa nahi di ja rahi hai bahar se khareedne bolte hain.",
+    "category": "Healthcare",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-004",
+    "text": "जिला अस्पताल में एम्बुलेंस समय पर नहीं पहुंची, जिससे मरीज की हालत गंभीर हो गई।",
+    "category": "Healthcare",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-005",
+    "text": "Emergency ward lacks oxygen cylinders and essential life-saving drugs at community health centre (CHC).",
+    "category": "Healthcare",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-006",
+    "text": "Ambulance call karne par 2 ghante tak nahi aayi patient ki halat critical ho gayi thi.",
+    "category": "Healthcare",
+    "language": "hinglish",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-007",
+    "text": "स्वास्थ्य केंद्र पर महिला चिकित्सक (गायनोलॉजिस्ट) न होने से प्रसूति महिलाओं को भारी परेशानी हो रही है।",
+    "category": "Healthcare",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-008",
+    "text": "Ultrasound and X-ray machines in district civil hospital non-functional for past three months.",
+    "category": "Healthcare",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-009",
+    "text": "CHC par anti-venom injection nahi mila jab saamp ne kata tha bahar private jana pada.",
+    "category": "Healthcare",
+    "language": "hinglish",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-010",
+    "text": "सरकारी अस्पताल के कर्मचारियों द्वारा इलाज और बेड देने के लिए अवैध पैसे की मांग की जा रही है।",
+    "category": "Healthcare",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-011",
+    "text": "Janani Suraksha Yojana payment not released to mother after delivery at government health center.",
+    "category": "Healthcare",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-012",
+    "text": "Hospital staff behavior is very abusive towards poor patients and medicines are sold in black.",
+    "category": "Healthcare",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-013",
+    "text": "टीकाकरण अभियान (Immunization) के टीके सामुदायिक केंद्र पर उपलब्ध नहीं हैं।",
+    "category": "Healthcare",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-014",
+    "text": "Blood bank in district hospital ran out of testing kits delaying urgent emergency transfusions.",
+    "category": "Healthcare",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-015",
+    "text": "सरकारी अस्पताल के प्रसव वार्ड में अस्वच्छता और संक्रमण का भारी खतरा है।",
+    "category": "Healthcare",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-016",
+    "text": "Doctor referring all normal delivery cases to private nursing homes for illegal commission.",
+    "category": "Healthcare",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-017",
+    "text": "Ayushman Bharat card hospital me accept nahi kiya bolte hain server down hai cash mangte hain.",
+    "category": "Healthcare",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-018",
+    "text": "रेबीज का इंजेक्शन (एंटी-रेबीज वैक्सीन) जिला अस्पताल में उपलब्ध नहीं है, कुत्ता काटने पर मरीज परेशान हैं।",
+    "category": "Healthcare",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-019",
+    "text": "Government dispensary pharmacist selling free medicines in black market.",
+    "category": "Healthcare",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-020",
+    "text": "108 ambulance driver asked for 1500 rupees diesel money to shift patient to medical college.",
+    "category": "Healthcare",
+    "language": "hinglish",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-021",
+    "text": "ब्लड टेस्ट और पैथोलॉजी रिपोर्ट देने में 10 दिन का समय लगाया जा रहा है।",
+    "category": "Healthcare",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-022",
+    "text": "ICU ventilator not operational in district hospital due to lack of trained technician.",
+    "category": "Healthcare",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-023",
+    "text": "PHC par delivery ke waqt nurse paise maang rahi thi nahi dene par discharge roka.",
+    "category": "Healthcare",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-024",
+    "text": "सरकारी अस्पताल में मोतियाबिंद ऑपरेशन के बाद कई मरीजों की आंखों में गंभीर संक्रमण हो गया।",
+    "category": "Healthcare",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-025",
+    "text": "Health card verification pending for approval at Chief Medical Officer (CMO) office.",
+    "category": "Healthcare",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HEA-026",
+    "text": "Dawa store par essential pain killers aur antibiotics out of stock batate hain.",
+    "category": "Healthcare",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-001",
+    "text": "प्राथमिक विद्यालय में शिक्षक महीनों से पढ़ाने नहीं आते और बच्चे दिनभर खेलते रहते हैं।",
+    "category": "Education",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-002",
+    "text": "Government primary school teachers consistently absent, severely impacting children's education.",
+    "category": "Education",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-003",
+    "text": "School me teacher time par nahi aate padhai bilkul nahi ho rahi hai bacho ka future kharab ho rha.",
+    "category": "Education",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-004",
+    "text": "स्कूल में मिड-डे मील (MDM) की गुणवत्ता बहुत खराब है और कई दिनों तक खाना बनता ही नहीं है।",
+    "category": "Education",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-005",
+    "text": "Mid-day meal served in government school is unhygienic and below nutrition standards.",
+    "category": "Education",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-006",
+    "text": "Mid day meal me keede nikle hain aur khana theek nahi banaya ja raha hai bache bimar ho rahe hain.",
+    "category": "Education",
+    "language": "hinglish",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-007",
+    "text": "विद्यालय का भवन जर्जर हो चुका है, छत से प्लास्टर गिर रहा है जिससे बच्चों की जान को खतरा है।",
+    "category": "Education",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-008",
+    "text": "Primary school building is dilapidated with leaking ceiling during rains creating safety hazard.",
+    "category": "Education",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-009",
+    "text": "School me ladkiyo ke liye toilet ki suvidha nahi hai jis wajah se ladkiya school nahi aa pa rahi.",
+    "category": "Education",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-010",
+    "text": "सरकारी स्कूल में बच्चों को किताबें और यूनिफॉर्म अभी तक वितरित नहीं की गई हैं, सत्र समाप्त होने वाला है।",
+    "category": "Education",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-011",
+    "text": "Drinking water facility not working in secondary school for 6 months.",
+    "category": "Education",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-012",
+    "text": "Scholarship money for SC/ST students not credited to student bank accounts after verification.",
+    "category": "Education",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-013",
+    "text": "आंगनवाड़ी केंद्र पर बच्चों को सूखा राशन और पोषाहार नहीं बांटा जा रहा है।",
+    "category": "Education",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-014",
+    "text": "Headmaster demanded illegal admission fees for enrollment in class 1 in violation of RTE.",
+    "category": "Education",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-015",
+    "text": "सरकारी स्कूल में बिजली और पंखे नहीं हैं, चिलचिलाती धूप में बच्चे बेहोश हो रहे हैं।",
+    "category": "Education",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-016",
+    "text": "High school laboratory and computer lab locked and unused due to lack of teacher appointment.",
+    "category": "Education",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-017",
+    "text": "Basic shiksha adhikari BSA ko shikayat bheji thi school boundary wall tootne ki par koi action nahi hua.",
+    "category": "Education",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-018",
+    "text": "अध्यापक स्कूल समय में निजी कार्य और कोचिंग पढ़ाते हैं, सरकारी बच्चों पर ध्यान नहीं देते।",
+    "category": "Education",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-019",
+    "text": "Sports grant and library book funds embezzled by school management committee.",
+    "category": "Education",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-020",
+    "text": "School me master ji bacho se jhadoo lagwate hain aur bartan dhulwate hain padhane ke bajay.",
+    "category": "Education",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-021",
+    "text": "दिव्यांग बच्चों के लिए स्कूल में रैंप और विशेष शौचालय की कोई व्यवस्था नहीं है।",
+    "category": "Education",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-022",
+    "text": "Board exam examination center in rural school lacks basic CCTV and drinking water amenities.",
+    "category": "Education",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-023",
+    "text": "Kasturba Gandhi Balika Vidyalaya me warden chhatraon ke sath durvyavhar karti hai.",
+    "category": "Education",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-024",
+    "text": "स्कूल के पास शराब का ठेका खुला हुआ है जिससे छात्रों की सुरक्षा को गंभीर खतरा है, तुरंत हटाया जाए।",
+    "category": "Education",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-025",
+    "text": "Government scholarship portal rejecting genuine student domicile certificates repeatedly.",
+    "category": "Education",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-EDU-026",
+    "text": "School bus ya transport nahi hone ki wajah se gaon ke bache 5 km paidal chalte hain.",
+    "category": "Education",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-001",
+    "text": "तहसील में दाखिल-खारिज (नामांतरण) का आवेदन 8 महीने से लंबित है, लेखपाल रिपोर्ट नहीं लगा रहा है।",
+    "category": "Land / Revenue",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-002",
+    "text": "Land mutation application pending at Tehsil for over six months due to patwari delay.",
+    "category": "Land / Revenue",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-003",
+    "text": "Dakhil kharij nahi ho raha hai tehsil me lekhpal paise ki demand kar raha hai.",
+    "category": "Land / Revenue",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-004",
+    "text": "ग्राम समाज की बंजर और चारागाह भूमि पर दबंगों द्वारा अवैध कब्जा कर लिया गया है।",
+    "category": "Land / Revenue",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-005",
+    "text": "Illegal encroachment on government public land and pond by powerful local mafia.",
+    "category": "Land / Revenue",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-006",
+    "text": "Gram sabha ki zameen par illegal kabza kar liya hai rasta rok diya gaya hai.",
+    "category": "Land / Revenue",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-007",
+    "text": "खेत की मेड़ और सीमांकन (नापी) के लिए 1 साल पहले आवेदन दिया था लेकिन कोई पैमाइश नहीं की गई।",
+    "category": "Land / Revenue",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-008",
+    "text": "Revenue official refusing to update land ownership records despite court decree.",
+    "category": "Land / Revenue",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-009",
+    "text": "Lekhpal aur kanungo khet ki paimayish karne nahi aa rahe hain aur rishwat mang rahe hain.",
+    "category": "Land / Revenue",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-010",
+    "text": "खतौनी में नाम की वर्तनी गलत दर्ज हो गई है, संशोधन के लिए बार-बार चक्कर लगाने पड़ रहे हैं।",
+    "category": "Land / Revenue",
+    "language": "hindi",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-011",
+    "text": "Compensation for land acquired for national highway not disbursed to affected farmers.",
+    "category": "Land / Revenue",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-012",
+    "text": "Chakbandi vibhag me record galat chadhane se aapas me vivaad khada ho gaya hai.",
+    "category": "Land / Revenue",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-013",
+    "text": "तालाब की जमीन पर अवैध निर्माण किया जा रहा है, रोकने पर धमकी दी जा रही है।",
+    "category": "Land / Revenue",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-014",
+    "text": "Tehsildar court certified copy of demarcation order not issued even after 90 days.",
+    "category": "Land / Revenue",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-015",
+    "text": "भू-माफिया द्वारा फर्जी वसीयत और बैनामा बनाकर गरीब किसान की जमीन हड़पने का प्रयास किया जा रहा है।",
+    "category": "Land / Revenue",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-016",
+    "text": "Patwari demanded 25000 rupees bribe to enter mutation order into computerized land record portal.",
+    "category": "Land / Revenue",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-017",
+    "text": "Zameen ki khatauni online par galat aarakshan darj ho gaya hai kripya theek karein.",
+    "category": "Land / Revenue",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-018",
+    "text": "नक्शा दुरुस्ती और पक्की पैमाइश का आदेश उपजिलाधिकारी (SDM) न्यायालय द्वारा पारित है किंतु तामील नहीं हुआ।",
+    "category": "Land / Revenue",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-019",
+    "text": "Public passage and cart track between agricultural fields blocked by adjacent landowner.",
+    "category": "Land / Revenue",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-020",
+    "text": "Gram pradhan ne shamshan ghat ki zameen par private dukaan banwa di hai.",
+    "category": "Land / Revenue",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-021",
+    "text": "विरासत दर्ज कराने के लिए ऑनलाइन आवेदन 6 महीने से राजस्व निरीक्षक के पास अटका पड़ा है।",
+    "category": "Land / Revenue",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-022",
+    "text": "Tribal land illegally transferred to non-tribal person in violation of revenue laws.",
+    "category": "Land / Revenue",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-023",
+    "text": "Kisan bahi aur land record copy lene ke liye tehsil staff chakkar lagwa rahe hain.",
+    "category": "Land / Revenue",
+    "language": "hinglish",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-024",
+    "text": "जमीन पर कब्जे को लेकर खूनी संघर्ष और हिंसा की आशंका है, तुरंत पुलिस और प्रशासन हस्तक्षेप करे।",
+    "category": "Land / Revenue",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-025",
+    "text": "Land acquisition circle rate compensation calculated unfairly lower than market value.",
+    "category": "Land / Revenue",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-LAN-026",
+    "text": "Chak road par deewar khadi kar ke tractor ka rasta band kar diya gaya hai.",
+    "category": "Land / Revenue",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-001",
+    "text": "प्रधानमंत्री आवास योजना (PMAY) की दूसरी किस्त 6 महीने बीत जाने के बाद भी खाते में नहीं भेजी गई।",
+    "category": "Housing",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-002",
+    "text": "Pradhan Mantri Awas Yojana installment not released even after roof level construction.",
+    "category": "Housing",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-003",
+    "text": "Awas yojana ki dusri kist nahi aayi hai chhat ka kaam ruka hua hai barish me ghar gir jayega.",
+    "category": "Housing",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-004",
+    "text": "आवास सूची के सर्वेक्षण में पात्र गरीब परिवार का नाम काट दिया गया है और अपात्रों को आवास दिया गया।",
+    "category": "Housing",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-005",
+    "text": "Eligible BPL homeless family excluded from housing beneficiary list while well-off families got approved.",
+    "category": "Housing",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-006",
+    "text": "PMAY list me se naam hata diya gram pradhan ne aur rishwat mang raha hai aawas pass karne ke liye.",
+    "category": "Housing",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-007",
+    "text": "आवास का पैसा जारी करने के नाम पर ब्लॉक कर्मचारी और बिचौलिए 20000 रुपये की मांग कर रहे हैं।",
+    "category": "Housing",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-008",
+    "text": "Geo-tagging verification for rural housing pending for 4 months by panchayat secretary.",
+    "category": "Housing",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-009",
+    "text": "Gram sevak awas ki geo tagging nahi kar raha jiski wajah se bank kist ruki hui hai.",
+    "category": "Housing",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-010",
+    "text": "इंदिरा आवास / पीएम आवास निर्माण में घटिया सामग्री की शिकायत पर कोई जांच नहीं हुई।",
+    "category": "Housing",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-011",
+    "text": "Urban housing subsidy under PMAY urban not credited to home loan account by nodal agency.",
+    "category": "Housing",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-012",
+    "text": "Kaccha ghar gir gaya hai barish me kripya aapatkalin awas yojana ke tahat sahayata karein.",
+    "category": "Housing",
+    "language": "hinglish",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-013",
+    "text": "मकान की छत गिरने से परिवार खुले आसमान के नीचे रहने को मजबूर है, आवास सहायता दी जाए।",
+    "category": "Housing",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-014",
+    "text": "Housing scheme grant money diverted to wrong bank account due to clerical IFSC code error.",
+    "category": "Housing",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-015",
+    "text": "आवास योजना के लाभार्थी का नाम पोर्टल पर स्वीकृत है लेकिन बैंक खाते में पैसा ट्रांसफर नहीं हो रहा।",
+    "category": "Housing",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-016",
+    "text": "Third installment for completion of rural pucca house pending inspection by block development officer.",
+    "category": "Housing",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-017",
+    "text": "Pradhan Mantri Gramin Awas Yojana me kist release karne ke liye bribe maang rahe hain.",
+    "category": "Housing",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-018",
+    "text": "बाढ़ और बारिश में मिट्टी का मकान ढह गया है, तिरपाल और तात्कालिक पुनर्वास सहायता प्रदान की जाए।",
+    "category": "Housing",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-019",
+    "text": "Homeless destitute widow living in broken plastic shed denied shelter under housing scheme.",
+    "category": "Housing",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-020",
+    "text": "Awas survey me lekhpal aur gram pradhan ne aapas me milkar apno ke naam add kar liye.",
+    "category": "Housing",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-021",
+    "text": "पीएम स्वनिधि और शहरी आवास योजना में सब्सिडी का दावा बैंक द्वारा होल्ड पर रखा गया है।",
+    "category": "Housing",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-022",
+    "text": "PMAY beneficiary physical house completed but completion certificate not issued.",
+    "category": "Housing",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-023",
+    "text": "Ghar banwane ke liye loan liya tha interest subsidy CLSS abhi tak nahi aayi bank me.",
+    "category": "Housing",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-024",
+    "text": "आग लगने से झोपड़ी जलकर राख हो गई, शासन से आपातकालीन आवास और राहत सहायता की दरकार है।",
+    "category": "Housing",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-025",
+    "text": "PMAY portal status showing invalid mobile number preventing biometric verification of house.",
+    "category": "Housing",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-HOU-026",
+    "text": "Garib mazdoor ka aawas aavedan patra block office se gayab kar diya gaya.",
+    "category": "Housing",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-001",
+    "text": "प्रधानमंत्री किसान सम्मान निधि (PM-Kisan) की पिछली 3 किस्तें बैंक खाते में नहीं आई हैं।",
+    "category": "Agriculture",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-002",
+    "text": "PM-Kisan Samman Nidhi installment stopped due to land seeding or e-KYC issue.",
+    "category": "Agriculture",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-003",
+    "text": "PM Kisan ka paisa nahi aaya pichle teen kiston se e-kyc bhi ho chuka hai fir bhi paisa atka hai.",
+    "category": "Agriculture",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-004",
+    "text": "सहकारी समिति पर यूरिया और डीएपी खाद की भारी कालाबाजारी हो रही है, किसानों को खाद नहीं मिल रही।",
+    "category": "Agriculture",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-005",
+    "text": "Fertilizer shortage and black marketing of urea at government cooperative society center.",
+    "category": "Agriculture",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-006",
+    "text": "Khad aur beej ki dukan par black marketing ho rahi hai MRP se zyada daam par becha ja rha.",
+    "category": "Agriculture",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-007",
+    "text": "ओलावृष्टि और बेमौसम बारिश से फसल नष्ट हो गई लेकिन फसल बीमा (PMFBY) का मुआवजा नहीं मिला।",
+    "category": "Agriculture",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-008",
+    "text": "Crop loss compensation under crop insurance scheme not assessed or credited to bank account.",
+    "category": "Agriculture",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-009",
+    "text": "Neher me paani nahi choda ja raha tail tak paani nahi pahuch raha fasal sookh rahi hai.",
+    "category": "Agriculture",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-010",
+    "text": "नहर की सफाई न होने से अंतिम छोर (टेल) तक सिंचाई का पानी नहीं पहुंच रहा है और फसलें सूख रही हैं।",
+    "category": "Agriculture",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-011",
+    "text": "Mandi me MSP par fasal khareedne se mana kar rahe hain aadhartiya kam daam de rahe hain.",
+    "category": "Agriculture",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-012",
+    "text": "Tractor subsidy approved but agriculture department officer not releasing sanction letter.",
+    "category": "Agriculture",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-013",
+    "text": "नकली कीटनाशक दवाइयों की बिक्री से किसानों की धान की फसल जलकर बर्बाद हो गई है।",
+    "category": "Agriculture",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-014",
+    "text": "Borewell tubewell electricity connection for agricultural irrigation pending for 2 years.",
+    "category": "Agriculture",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-015",
+    "text": "कृषि उपज मंडी समिति में तौल में धांधली की जा रही है और किसानों को पर्ची नहीं दी जा रही।",
+    "category": "Agriculture",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-016",
+    "text": "Paddy procurement center refusing to buy farmer grain citing false moisture level excuses.",
+    "category": "Agriculture",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-017",
+    "text": "Kisan credit card KCC renewal par bank manager commission aur rishwat ki mang kar raha hai.",
+    "category": "Agriculture",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-018",
+    "text": "सूखा पड़ने के कारण मक्का और बाजरा की फसल सूख गई, त्वरित कृषि राहत पैकेज घोषित किया जाए।",
+    "category": "Agriculture",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-019",
+    "text": "Locust and pest attack destroyed vegetable crops, agricultural department survey team not visiting.",
+    "category": "Agriculture",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-020",
+    "text": "Nehar ka tatbandh toot gaya hai khet me paani bhar gaya fasal jalmagn ho gayi hai.",
+    "category": "Agriculture",
+    "language": "hinglish",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-021",
+    "text": "कृषि यंत्र (कल्टीवेटर, रोटावेटर) अनुदान योजना में लाटरी में नाम आने के बाद भी सब्सिडी नहीं मिली।",
+    "category": "Agriculture",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-022",
+    "text": "Spurious sub-standard seeds sold by registered cooperative led to zero germination in field.",
+    "category": "Agriculture",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-023",
+    "text": "Ganna kisan ganna bhugtan pichle season ka cheeni mil se nahi mila bhari aarthik sankat.",
+    "category": "Agriculture",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-024",
+    "text": "जंगली जानवरों और आवारा पशुओं द्वारा फसल नष्ट करने से रोकने के लिए तारबंदी योजना का लाभ नहीं मिल रहा।",
+    "category": "Agriculture",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-025",
+    "text": "Agricultural soil testing health card not distributed after taking soil samples 1 year ago.",
+    "category": "Agriculture",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-AGR-026",
+    "text": "Fasal bima company helpline claim register karne se mana karti hai bolti hai offline apply karo.",
+    "category": "Agriculture",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-001",
+    "text": "थाने में चोरी की तहरीर देने पर भी पुलिस एफआईआर (FIR) दर्ज नहीं कर रही है और टालमटोल कर रही है।",
+    "category": "Police / Law and Order",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-002",
+    "text": "Police station refusing to register FIR for house burglary and physical assault.",
+    "category": "Police / Law and Order",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-003",
+    "text": "Thana police FIR darj nahi kar rahi hai aur ulta hume hi dhamka rahe hain.",
+    "category": "Police / Law and Order",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-004",
+    "text": "बाजार में कुछ असामाजिक तत्वों द्वारा खुलेआम रंगदारी और व्यापारियों से अवैध वसूली की जा रही है।",
+    "category": "Police / Law and Order",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-005",
+    "text": "Local goons threatening shopkeepers and demanding illegal extortion money every week.",
+    "category": "Police / Law and Order",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-006",
+    "text": "Colony me sharabi aur gunde logo ko pareshan karte hain mahilao se chhedchhad karte hain.",
+    "category": "Police / Law and Order",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-007",
+    "text": "गांव में शराब माफिया अवैध कच्ची शराब बेच रहे हैं, जिससे आए दिन झगड़े और अशांति होती है।",
+    "category": "Police / Law and Order",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-008",
+    "text": "Lack of police patrolling in rural area leading to surge in cattle theft and harassment.",
+    "category": "Police / Law and Order",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-009",
+    "text": "Hamare parivar ko jaan se maarne ki dhamki di ja rahi hai kripya suraksha pradan karein.",
+    "category": "Police / Law and Order",
+    "language": "hinglish",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-010",
+    "text": "महिला सुरक्षा और छेड़छाड़ की शिकायत पर बीट सिपाही द्वारा कोई कार्रवाई नहीं की गई।",
+    "category": "Police / Law and Order",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-011",
+    "text": "Police officers demanding bribe to release seized valid vehicle.",
+    "category": "Police / Law and Order",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-012",
+    "text": "Cyber fraud reporting done on 1930 portal but local cyber cell has not frozen fraudulent accounts.",
+    "category": "Police / Law and Order",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-013",
+    "text": "दुकानदार पर जानलेवा हमला हुआ लेकिन आरोपी खुलेआम घूम रहे हैं और पुलिस गिरफ्तार नहीं कर रही।",
+    "category": "Police / Law and Order",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-014",
+    "text": "Unauthorized loudspeaker noise throughout night disrupting patient sleep despite supreme court ban.",
+    "category": "Police / Law and Order",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-015",
+    "text": "थाना प्रभारी दबंगों से सांठगांठ कर पीड़ित परिवार पर ही फर्जी मुकदमा दर्ज करने का दबाव बना रहे हैं।",
+    "category": "Police / Law and Order",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-016",
+    "text": "Chain snatching and armed robbery occurring daily on highway without any police check post.",
+    "category": "Police / Law and Order",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-017",
+    "text": "Traffic police wale bina kisi reason ke gaadi rok kar badtameezi karte hain aur challan kaat dete hain.",
+    "category": "Police / Law and Order",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-018",
+    "text": "नाबालिग बेटी के अपहरण की शिकायत पर पुलिस 4 दिन से कोई कार्रवाई नहीं कर रही है।",
+    "category": "Police / Law and Order",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-019",
+    "text": "Illegal gambling den running openly near primary school with local police patronage.",
+    "category": "Police / Law and Order",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-020",
+    "text": "Gareeb e-rickshaw chalak ko traffic police ne maara peeta aur illegal challan banaya.",
+    "category": "Police / Law and Order",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-021",
+    "text": "जमीन विवाद में दूसरे पक्ष ने लाठी-डंडों से हमला कर दिया जिसमें दो लोग गंभीर रूप से घायल हैं।",
+    "category": "Police / Law and Order",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-022",
+    "text": "Hit and run vehicle driver escaped police did not collect CCTV footage from intersection.",
+    "category": "Police / Law and Order",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-023",
+    "text": "Padosi daily raat ko sharab peekar gaali galoch aur hinsa karta hai police 112 par phone nahi lagta.",
+    "category": "Police / Law and Order",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-024",
+    "text": "व्यापारी को फोन पर फिरौती (रंगदारी) न देने पर गोली मारने की धमकी दी जा रही है।",
+    "category": "Police / Law and Order",
+    "language": "hindi",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-025",
+    "text": "Police investigation in murder case is compromised and investigating officer taking bribes.",
+    "category": "Police / Law and Order",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-POL-026",
+    "text": "Bail milne ke baad aaropi gawaah ko dhamka rahe hain court me bayan badalne ke liye.",
+    "category": "Police / Law and Order",
+    "language": "hinglish",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-001",
+    "text": "गांव के मुख्य बस स्टॉप पर सरकारी रोडवेज बस नहीं रुकती, जिससे छात्रों और नौकरीपेशा लोगों को परेशानी होती है।",
+    "category": "Transport",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-002",
+    "text": "State transport buses skipping designated rural bus stops causing immense inconvenience.",
+    "category": "Transport",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-003",
+    "text": "Roadways bus hamare gaon ke stop par nahi rukti direct nikal jaati hai travel me dikkat hoti hai.",
+    "category": "Transport",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-004",
+    "text": "डग्गामार और अवैध प्राइवेट बस चालक यात्रियों से मनमाना किराया वसूल रहे हैं और ओवरलोडिंग कर रहे हैं।",
+    "category": "Transport",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-005",
+    "text": "Private minibus operators overcharging passengers and driving dangerously on state highway.",
+    "category": "Transport",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-006",
+    "text": "Bus stand par safai aur peene ke paani ki koi vyavastha nahi hai shed bhi toota hua hai.",
+    "category": "Transport",
+    "language": "hinglish",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-007",
+    "text": "बस स्टैंड पर यात्रियों के बैठने के लिए शेड टूटा हुआ है और कोई पीने के पानी की व्यवस्था नहीं है।",
+    "category": "Transport",
+    "language": "hindi",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-008",
+    "text": "Auto rickshaw operators plying without valid route permits and overcharging daily commuters.",
+    "category": "Transport",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-009",
+    "text": "Gramin transport service raste par band kar di gayi hai koi bus connectivity nahi bachi.",
+    "category": "Transport",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-010",
+    "text": "आरटीओ कार्यालय में ड्राइविंग लाइसेंस और फिटनेस प्रमाण पत्र जारी करने में भारी दलाली हो रही है।",
+    "category": "Transport",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-011",
+    "text": "Heavy overloaded trucks plying on restricted rural bridge risking collapse.",
+    "category": "Transport",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-012",
+    "text": "E-rickshaw drivers creating massive traffic gridlock at railway station intersection.",
+    "category": "Transport",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-013",
+    "text": "रोडवेज चालक बस को तेज गति और लापरवाही से चलाकर यात्रियों की जान जोखिम में डालते हैं।",
+    "category": "Transport",
+    "language": "hindi",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-014",
+    "text": "Interstate bus permit violations and passenger harassment by conductor at state depot.",
+    "category": "Transport",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-015",
+    "text": "ग्रामीण क्षेत्र के लिए अनुबंधित बस सेवा पिछले तीन महीने से बिना सूचना बंद कर दी गई है।",
+    "category": "Transport",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-016",
+    "text": "Regional transport office (RTO) driving test slot not allotted even after 6 months of fee payment.",
+    "category": "Transport",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-017",
+    "text": "Bus conductor mahila sawariyon aur vridha pensioners se ticket ke poore paise vasool raha hai.",
+    "category": "Transport",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-018",
+    "text": "सार्वजनिक बसों की हालत खस्ताहाल है, खिड़कियों के शीशे टूटे हैं और सीटें फटी हुई हैं।",
+    "category": "Transport",
+    "language": "hindi",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-019",
+    "text": "Reckless driving by private university buses threatening safety of pedestrians on narrow village road.",
+    "category": "Transport",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-020",
+    "text": "Auto union wale dusre e-rickshaw ko stand par aane nahi dete aur marpeet karte hain.",
+    "category": "Transport",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-021",
+    "text": "रोडवेज बस डिपो में महिला यात्रियों के लिए सुरक्षित प्रतीक्षा कक्ष और शौचालय नहीं है।",
+    "category": "Transport",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-022",
+    "text": "Unlicensed commercial trucks parking on both sides of state highway blocking emergency vehicles.",
+    "category": "Transport",
+    "language": "english",
+    "urgency": "Critical",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-023",
+    "text": "Commercial vehicle fitness test pass karwane ke liye RTO babu 5000 rishwat maang raha hai.",
+    "category": "Transport",
+    "language": "hinglish",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-024",
+    "text": "बस कंडक्टर ने छात्र पास (Student Concession Pass) मान्य करने से मना कर दिया और बस से उतार दिया।",
+    "category": "Transport",
+    "language": "hindi",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-025",
+    "text": "State transport department website ticketing portal down since 48 hours unable to cancel ticket.",
+    "category": "Transport",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-TRA-026",
+    "text": "Gaon se tehsil jane ke liye subah aur sham ek bhi transport bus nahi chalti.",
+    "category": "Transport",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
   }
 ]

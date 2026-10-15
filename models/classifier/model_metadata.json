@@ -1,0 +1,24 @@
+{
+  "model_type": "TF-IDF (Word+Char n-grams) + Calibrated Linear SVM (CPU)",
+  "num_classes": 13,
+  "classes": [
+    "Agriculture",
+    "Education",
+    "Electricity",
+    "Healthcare",
+    "Housing",
+    "Land / Revenue",
+    "Pension / Social Welfare",
+    "Police / Law and Order",
+    "Ration / Food Supply",
+    "Road / Infrastructure",
+    "Sanitation",
+    "Transport",
+    "Water Supply"
+  ],
+  "validated_threshold": 0.32,
+  "train_samples": 236,
+  "val_accuracy": 0.6471,
+  "device": "cpu",
+  "cpu_ram_friendly": true
+}

@@ -1,26 +1,27 @@
 /**
  * Janta Darbar AI - Frontend Client Logic
- * Handles file upload, real-time pipeline visualization, API communication,
- * and officer triage workflow.
+ * Text-Only Citizen Grievance Analysis & Officer Decision Support Console (13 Domains).
  */
 
 // Global State
-let currentTab = 'upload';
-let selectedFile = null;
+let currentTab = 'text';
 let currentAnalysisResult = null;
 let progressInterval = null;
 
-// Synthetic demo applications dictionary
+// Pre-configured synthetic demo applications covering diverse categories & scripts
 const SYNTHETIC_SAMPLES = {
     pension_hi: "मेरी वृद्धावस्था पेंशन पिछले 6 महीने से बैंक खाते में नहीं आ रही है। कृपया सहायता करें।",
+    electricity_hinglish: "Gaon ka transformer phuk gaya hai pichle ek hafte se bijli nahi aa rahi hai.",
+    water_hi: "पाइपलाइन में गंदा और बदबूदार पानी आ रहा है, दूषित जल पीने से लोग बीमार पड़ रहे हैं।",
     ration_hinglish: "Dealer ration nahi de raha h. Bolta hai ki server down hai aur fingerprint match nhi ho rha.",
-    road_en: "The main connecting road between the village and district hospital is severely damaged and waterlogged.",
-    road_critical: "पुलिया टूट जाने के कारण 4 गांवों का संपर्क कट गया है। एम्बुलेंस भी गांव में नहीं आ पा रही है।"
+    road_critical: "पुलिया टूट जाने के कारण 4 गांवों का संपर्क कट गया है। एम्बुलेंस भी गांव में नहीं आ पा रही है।",
+    healthcare_en: "Emergency ward lacks oxygen cylinders and essential life-saving drugs at community health centre.",
+    police_hi: "थाने में चोरी की तहरीर देने पर भी पुलिस एफआईआर दर्ज नहीं कर रही है और टालमटोल कर रही है।",
+    oos_en: "I want to apply for a tourist visa to Canada and need travel itinerary assistance."
 };
 
 // Initialize on DOM ready
 document.addEventListener('DOMContentLoaded', () => {
-    initDropzone();
     checkSystemHealth();
 });
 
@@ -33,7 +34,9 @@ async function checkSystemHealth() {
         const res = await fetch('/health');
         if (res.ok) {
             const data = await res.json();
-            statusEl.textContent = `Online (${data.device.toUpperCase()} Mode • CPU Ready)`;
+            const providerName = data.llm_provider ? data.llm_provider.toUpperCase() : 'AI';
+            const llmLabel = data.has_gemini_api_key ? `${providerName} Active` : 'Local Fallback Engine';
+            statusEl.textContent = `Online (${data.device.toUpperCase()} • ${llmLabel})`;
             statusEl.style.color = '#34d399';
         } else {
             statusEl.textContent = 'Server Connected (Standby)';
@@ -51,88 +54,16 @@ function switchTab(tabId) {
     currentTab = tabId;
     
     // Update tab buttons
-    document.getElementById('tabUploadBtn').classList.toggle('active', tabId === 'upload');
-    document.getElementById('tabTextBtn').classList.toggle('active', tabId === 'text');
-    document.getElementById('tabSamplesBtn').classList.toggle('active', tabId === 'samples');
+    const tabTextBtn = document.getElementById('tabTextBtn');
+    const tabSamplesBtn = document.getElementById('tabSamplesBtn');
+    if (tabTextBtn) tabTextBtn.classList.toggle('active', tabId === 'text');
+    if (tabSamplesBtn) tabSamplesBtn.classList.toggle('active', tabId === 'samples');
 
     // Update tab content visibility
-    document.getElementById('uploadTabContent').classList.toggle('hidden', tabId !== 'upload');
-    document.getElementById('textTabContent').classList.toggle('hidden', tabId !== 'text');
-    document.getElementById('samplesTabContent').classList.toggle('hidden', tabId !== 'samples');
-}
-
-/**
- * Configure Drag & Drop Dropzone
- */
-function initDropzone() {
-    const dropzone = document.getElementById('dropzone');
-    const fileInput = document.getElementById('fileInput');
-
-    ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
-        dropzone.addEventListener(eventName, (e) => {
-            e.preventDefault();
-            e.stopPropagation();
-        }, false);
-    });
-
-    ['dragenter', 'dragover'].forEach(eventName => {
-        dropzone.addEventListener(eventName, () => dropzone.classList.add('dragover'), false);
-    });
-
-    ['dragleave', 'drop'].forEach(eventName => {
-        dropzone.addEventListener(eventName, () => dropzone.classList.remove('dragover'), false);
-    });
-
-    dropzone.addEventListener('drop', (e) => {
-        const dt = e.dataTransfer;
-        const files = dt.files;
-        if (files && files.length > 0) {
-            handleFileSelection(files[0]);
-        }
-    });
-
-    fileInput.addEventListener('change', (e) => {
-        if (e.target.files && e.target.files.length > 0) {
-            handleFileSelection(e.target.files[0]);
-        }
-    });
-}
-
-/**
- * Handle chosen file & render thumbnail preview
- */
-function handleFileSelection(file) {
-    selectedFile = file;
-    document.getElementById('dropzoneDefault').classList.add('hidden');
-    const previewBox = document.getElementById('selectedFilePreview');
-    previewBox.classList.remove('hidden');
-
-    document.getElementById('previewFileName').textContent = file.name;
-    document.getElementById('previewFileSize').textContent = formatFileSize(file.size);
-
-    const thumbnailWrapper = document.getElementById('thumbnailWrapper');
-    const thumbnailImg = document.getElementById('imageThumbnail');
-
-    if (file.type.startsWith('image/')) {
-        const reader = new FileReader();
-        reader.onload = (e) => {
-            thumbnailImg.src = e.target.result;
-            thumbnailWrapper.classList.remove('hidden');
-        };
-        reader.readAsDataURL(file);
-    } else {
-        thumbnailWrapper.classList.add('hidden');
-    }
-}
-
-/**
- * Clear selected file
- */
-function clearSelectedFile() {
-    selectedFile = null;
-    document.getElementById('fileInput').value = '';
-    document.getElementById('dropzoneDefault').classList.remove('hidden');
-    document.getElementById('selectedFilePreview').classList.add('hidden');
+    const textTabContent = document.getElementById('textTabContent');
+    const samplesTabContent = document.getElementById('samplesTabContent');
+    if (textTabContent) textTabContent.classList.toggle('hidden', tabId !== 'text');
+    if (samplesTabContent) samplesTabContent.classList.toggle('hidden', tabId !== 'samples');
 }
 
 /**
@@ -153,61 +84,22 @@ async function triggerAnalysis() {
     dismissError();
     document.getElementById('resultsSection').classList.add('hidden');
 
-    if (currentTab === 'upload') {
-        if (!selectedFile) {
-            showError('Please upload an application image or PDF file before analyzing.');
-            return;
-        }
-        await analyzeUploadedImage(selectedFile);
-    } else if (currentTab === 'text') {
-        const text = document.getElementById('directTextInput').value.trim();
-        if (!text) {
-            showError('Please enter grievance text in Hindi, English, or Hinglish.');
-            return;
-        }
-        await analyzeDirectText(text);
-    } else if (currentTab === 'samples') {
-        showError('Please select a synthetic sample card to load into text mode.');
+    const text = document.getElementById('directTextInput').value.trim();
+    if (!text) {
+        showError('Please enter citizen grievance text in Hindi, English, or Hinglish.');
+        return;
     }
+    await analyzeDirectText(text);
 }
 
 /**
- * Call POST /analyze (Multipart Image Upload)
+ * Call POST /analyze (Direct Text Input)
  */
-async function analyzeUploadedImage(file) {
-    startProgressAnimation(true);
-    const formData = new FormData();
-    formData.append('file', file);
+async function analyzeDirectText(text) {
+    startProgressAnimation();
 
     try {
         const response = await fetch('/analyze', {
-            method: 'POST',
-            body: formData
-        });
-
-        const data = await response.json();
-        stopProgressAnimation();
-
-        if (!response.ok || !data.success) {
-            showError(data.error || 'Failed to process application image. Please check image clarity.');
-            return;
-        }
-
-        renderResults(data);
-    } catch (err) {
-        stopProgressAnimation();
-        showError(`Network / Server Error: ${err.message}. Please check if backend is running.`);
-    }
-}
-
-/**
- * Call POST /analyze-text (Direct Text Input)
- */
-async function analyzeDirectText(text) {
-    startProgressAnimation(false);
-
-    try {
-        const response = await fetch('/analyze-text', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ text })
@@ -217,29 +109,28 @@ async function analyzeDirectText(text) {
         stopProgressAnimation();
 
         if (!response.ok || !data.success) {
-            showError(data.detail || data.error || 'Failed to analyze text.');
+            showError(data.detail || data.error || 'Failed to analyze grievance text.');
             return;
         }
 
         renderResults(data);
     } catch (err) {
         stopProgressAnimation();
-        showError(`Network / Server Error: ${err.message}. Please check if backend is running.`);
+        showError(`Network / Server Error: ${err.message}. Please verify the backend is running.`);
     }
 }
 
 /**
- * Progress Stepper Animation
+ * Progress Stepper Animation (Text-Only NLP Pipeline)
  */
-function startProgressAnimation(isImageMode) {
+function startProgressAnimation() {
     const progressCard = document.getElementById('progressCard');
     const analyzeBtn = document.getElementById('analyzeBtn');
     progressCard.classList.remove('hidden');
     analyzeBtn.disabled = true;
 
     const steps = [
-        'stepUpload',
-        'stepOCR',
+        'stepInput',
         'stepNLP',
         'stepClassify',
         'stepUrgency',
@@ -249,34 +140,35 @@ function startProgressAnimation(isImageMode) {
     // Reset step classes
     steps.forEach(id => {
         const el = document.getElementById(id);
-        el.className = 'step-item';
+        if (el) el.className = 'step-item';
     });
 
     let currentStep = 0;
     const startTime = Date.now();
     const timerEl = document.getElementById('progressTimer');
 
-    // If text mode, step 1 & 2 are skipped quickly
-    const stepDuration = isImageMode ? 350 : 150;
-
     progressInterval = setInterval(() => {
         const elapsed = ((Date.now() - startTime) / 1000).toFixed(1);
-        timerEl.textContent = `${elapsed}s`;
+        if (timerEl) timerEl.textContent = `${elapsed}s`;
 
         if (currentStep < steps.length) {
             if (currentStep > 0) {
-                document.getElementById(steps[currentStep - 1]).className = 'step-item completed';
+                const prevEl = document.getElementById(steps[currentStep - 1]);
+                if (prevEl) prevEl.className = 'step-item completed';
             }
-            document.getElementById(steps[currentStep]).className = 'step-item active';
+            const curEl = document.getElementById(steps[currentStep]);
+            if (curEl) curEl.className = 'step-item active';
             currentStep++;
         }
-    }, stepDuration);
+    }, 100);
 }
 
 function stopProgressAnimation() {
     clearInterval(progressInterval);
-    document.getElementById('progressCard').classList.add('hidden');
-    document.getElementById('analyzeBtn').disabled = false;
+    const progressCard = document.getElementById('progressCard');
+    const analyzeBtn = document.getElementById('analyzeBtn');
+    if (progressCard) progressCard.classList.add('hidden');
+    if (analyzeBtn) analyzeBtn.disabled = false;
 }
 
 /**
@@ -288,22 +180,64 @@ function renderResults(data) {
     resSection.classList.remove('hidden');
 
     // Latency
-    document.getElementById('latencyBadge').textContent = `Processed in ${data.processing_time_ms}ms`;
+    document.getElementById('latencyBadge').textContent = `Processed in ${data.processing_time_ms}ms (CPU)`;
+
+    // Analysis Mode Badge
+    const modeBadge = document.getElementById('analysisModeBadge');
+    if (modeBadge) {
+        if (data.analysis_mode && data.analysis_mode !== 'local_fallback') {
+            const pName = data.analysis_mode.toUpperCase();
+            modeBadge.className = 'analysis-mode-badge mode-gemini';
+            modeBadge.innerHTML = `✨ ${pName} AI Powered`;
+            modeBadge.title = `Analyzed using ${pName} LLM with structured schema validation`;
+        } else {
+            modeBadge.className = 'analysis-mode-badge mode-fallback';
+            modeBadge.innerHTML = '🛡️ Local Fallback Engine';
+            modeBadge.title = 'Running on local TF-IDF + Calibrated Linear SVM & rule-based heuristics';
+        }
+    }
 
     // 1. Category & Confidence
     document.getElementById('resCategory').textContent = data.category;
-    document.getElementById('modelTypeTag').textContent = data.model_type.includes('transformer') 
-        ? 'Pretrained Multilingual Transformer' 
-        : 'Keyword Similarity Baseline';
+    document.getElementById('modelTypeTag').textContent = data.model_type || 'TF-IDF + Calibrated Linear SVM';
 
-    const confPct = Math.round(data.confidence * 100);
-    document.getElementById('resConfidenceBadge').textContent = `${confPct}% Match`;
+    const confPct = Math.round((data.confidence || 0) * 100);
+    const confLabel = data.confidence_label || 'Estimated Probability';
+    document.getElementById('resConfidenceBadge').textContent = `${confPct}% (${confLabel})`;
+
+    // Review Status Pill
+    const reviewStatusEl = document.getElementById('resReviewStatus');
+    const reviewStatus = data.review_status || 'Needs Officer Review';
+    reviewStatusEl.textContent = reviewStatus;
+    if (reviewStatus.includes('Needs') || data.is_out_of_scope) {
+        reviewStatusEl.className = 'review-status-pill status-needs-review';
+    } else if (reviewStatus.includes('Overridden')) {
+        reviewStatusEl.className = 'review-status-pill status-overridden';
+    } else {
+        reviewStatusEl.className = 'review-status-pill status-pending';
+    }
+
+    // Reset override dropdown
+    const selectEl = document.getElementById('officerCategorySelect');
+    if (selectEl) {
+        selectEl.value = data.category;
+    }
+    const overrideNotice = document.getElementById('overrideNotice');
+    if (overrideNotice) {
+        overrideNotice.className = 'override-notice hidden';
+        overrideNotice.textContent = '';
+    }
 
     // Category Score Bars
     const scoreBarsContainer = document.getElementById('scoreBarsContainer');
     scoreBarsContainer.innerHTML = '';
     if (data.all_category_scores) {
-        Object.entries(data.all_category_scores).forEach(([cat, score]) => {
+        // Sort by score descending and take top 5
+        const sorted = Object.entries(data.all_category_scores)
+            .sort((a, b) => b[1] - a[1])
+            .slice(0, 5);
+
+        sorted.forEach(([cat, score]) => {
             const pct = Math.round(score * 100);
             const row = document.createElement('div');
             row.className = 'score-bar-row';
@@ -333,17 +267,16 @@ function renderResults(data) {
         factorsList.appendChild(item);
     });
 
-    // 3. Routing & SLA
+    // 3. Routing & Indicative Triage Target
     document.getElementById('resDepartment').textContent = data.assigned_department;
     document.getElementById('resOfficer').textContent = data.designated_officer;
     document.getElementById('resSLA').textContent = `${data.sla_label} (${data.recommended_sla_days} Days)`;
 
     // 4. Subsystems
-    document.getElementById('ocrEngineTag').textContent = data.ocr_metadata?.engine || 'Direct Text Input';
     document.getElementById('resHinglishStatus').textContent = data.is_hinglish_normalized ? 'Normalized' : 'Standard';
 
     // 5. Application Text Dossier
-    document.getElementById('resLanguageBadge').textContent = data.language.toUpperCase();
+    document.getElementById('resLanguageBadge').textContent = (data.language || 'unknown').toUpperCase();
     document.getElementById('resApplicationText').textContent = data.extracted_text;
     toggleTextView('extracted');
 
@@ -365,6 +298,57 @@ function renderResults(data) {
         checklistEl.appendChild(li);
     });
 
+    // Disclaimer
+    const disclaimerEl = document.getElementById('resDisclaimer');
+    if (disclaimerEl && data.disclaimer) {
+        disclaimerEl.textContent = data.disclaimer;
+    }
+
+    // 8. Official Government Portals
+    const portalsListEl = document.getElementById('officialPortalsList');
+    if (portalsListEl) {
+        portalsListEl.innerHTML = '';
+        const portals = data.official_portals || [];
+        if (portals.length === 0) {
+            portalsListEl.innerHTML = '<div class="portal-jurisdiction">No specific portal matched for this category. File via District Collectorate Dak Counter.</div>';
+        } else {
+            portals.forEach(portal => {
+                const item = document.createElement('div');
+                item.className = 'portal-item';
+                item.innerHTML = `
+                    <div class="portal-item-top">
+                        <span class="portal-name">${portal.name}</span>
+                        <a href="${portal.url}" target="_blank" rel="noopener noreferrer" class="portal-link">
+                            Open Portal ↗
+                        </a>
+                    </div>
+                    <div class="portal-jurisdiction">Jurisdiction: ${portal.jurisdiction}</div>
+                    <div class="portal-relevance">${portal.relevance}</div>
+                `;
+                portalsListEl.appendChild(item);
+            });
+        }
+    }
+
+    // 9. Missing Information / Citizen Proofs Needed (Gemini Insight)
+    const missingCard = document.getElementById('missingInfoCard');
+    const missingList = document.getElementById('missingInfoList');
+    if (missingCard && missingList) {
+        const missingItems = data.missing_information || [];
+        if (missingItems.length > 0) {
+            missingList.innerHTML = '';
+            missingItems.forEach(item => {
+                const li = document.createElement('li');
+                li.className = 'missing-info-item';
+                li.innerHTML = `<span class="missing-bullet">⚠</span><span>${item}</span>`;
+                missingList.appendChild(li);
+            });
+            missingCard.classList.remove('hidden');
+        } else {
+            missingCard.classList.add('hidden');
+        }
+    }
+
     // Reset Decision Notice
     const decisionNotice = document.getElementById('decisionNotice');
     decisionNotice.className = 'decision-notice hidden';
@@ -375,7 +359,81 @@ function renderResults(data) {
 }
 
 /**
- * Toggle text view between raw OCR and normalized text
+ * Handle Officer Category Override / Correction
+ */
+async function applyCategoryCorrection() {
+    if (!currentAnalysisResult) return;
+
+    const selectEl = document.getElementById('officerCategorySelect');
+    const selectedCategory = selectEl.value;
+    if (!selectedCategory) {
+        alert('Please choose a target category to apply correction.');
+        return;
+    }
+
+    try {
+        const response = await fetch('/api/override-category', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                category: selectedCategory,
+                original_text: currentAnalysisResult.extracted_text,
+                priority: currentAnalysisResult.priority
+            })
+        });
+
+        if (!response.ok) {
+            throw new Error('Failed to retrieve routing for corrected category.');
+        }
+
+        const guidance = await response.json();
+
+        // Update active state
+        currentAnalysisResult.category = guidance.category;
+        currentAnalysisResult.assigned_department = guidance.assigned_department;
+        currentAnalysisResult.designated_officer = guidance.designated_officer;
+        currentAnalysisResult.suggested_action = guidance.suggested_action;
+        currentAnalysisResult.verification_checklist = guidance.verification_checklist;
+        currentAnalysisResult.recommended_sla_days = guidance.recommended_sla_days;
+        currentAnalysisResult.sla_label = guidance.sla_label;
+
+        // Update UI
+        document.getElementById('resCategory').textContent = guidance.category;
+        document.getElementById('resDepartment').textContent = guidance.assigned_department;
+        document.getElementById('resOfficer').textContent = guidance.designated_officer;
+        document.getElementById('resSLA').textContent = `${guidance.sla_label} (${guidance.recommended_sla_days} Days)`;
+        document.getElementById('resSuggestedAction').textContent = guidance.suggested_action;
+        document.getElementById('editActionTextarea').value = guidance.suggested_action;
+
+        // Update Review Status Pill
+        const reviewStatusEl = document.getElementById('resReviewStatus');
+        reviewStatusEl.textContent = 'Officer Overridden & Verified';
+        reviewStatusEl.className = 'review-status-pill status-overridden';
+
+        // Update Checklist
+        const checklistEl = document.getElementById('resChecklist');
+        checklistEl.innerHTML = '';
+        (guidance.verification_checklist || []).forEach((item, idx) => {
+            const li = document.createElement('li');
+            li.className = 'checklist-item';
+            li.innerHTML = `
+                <input type="checkbox" id="chk_${idx}">
+                <label for="chk_${idx}">${item}</label>
+            `;
+            checklistEl.appendChild(li);
+        });
+
+        // Show feedback banner
+        const overrideNotice = document.getElementById('overrideNotice');
+        overrideNotice.textContent = `✓ Category corrected to '${guidance.category}'. Administrative routing and checklist updated.`;
+        overrideNotice.className = 'override-notice notice-success';
+    } catch (err) {
+        alert(`Error updating category: ${err.message}`);
+    }
+}
+
+/**
+ * Toggle text view between original and normalized text
  */
 function toggleTextView(mode) {
     if (!currentAnalysisResult) return;
@@ -428,27 +486,32 @@ function officerDecision(action) {
     if (action === 'Approve') {
         notice.className = 'decision-notice notice-approved';
         notice.innerHTML = `
-            <strong>✓ DISPATCH APPROVED (${timestamp}):</strong> 
-            Grievance successfully assigned to <em>${currentAnalysisResult?.assigned_department}</em>. 
-            Official disposal acknowledgement generated in officer audit log.
+            <strong>✓ ACTION REVIEWED BY PRESIDING OFFICER (${timestamp}):</strong><br>
+            AI suggested action verified and noted for administrative triage review.
+            <div style="font-size: 0.8rem; margin-top: 0.35rem; color: #a7f3d0;">
+                (Prototype session demonstration record — official orders and statutory dispatches require authorized government processes.)
+            </div>
         `;
     } else {
         notice.className = 'decision-notice notice-rejected';
         notice.innerHTML = `
-            <strong>✕ GRIEVANCE REJECTED / MARKED FOR RE-FILING (${timestamp}):</strong> 
-            Application returned with notification to citizen for missing particulars.
+            <strong>✕ CLARIFICATION / RE-FILING REQUIRED (${timestamp}):</strong><br>
+            Application marked for citizen follow-up or jurisdiction verification.
+            <div style="font-size: 0.8rem; margin-top: 0.35rem; color: #fecaca;">
+                (Prototype session demonstration record — no external government notice dispatched.)
+            </div>
         `;
     }
     notice.classList.remove('hidden');
 }
 
 /**
- * Utility: Copy extracted text to clipboard
+ * Utility: Copy grievance text to clipboard
  */
 function copyExtractedText() {
     if (!currentAnalysisResult) return;
     navigator.clipboard.writeText(currentAnalysisResult.extracted_text).then(() => {
-        alert('Extracted application text copied to clipboard.');
+        alert('Grievance text copied to clipboard.');
     });
 }
 
@@ -463,7 +526,6 @@ function printReport() {
  * Utility: Reset form
  */
 function resetForm() {
-    clearSelectedFile();
     document.getElementById('directTextInput').value = '';
     document.getElementById('resultsSection').classList.add('hidden');
     dismissError();
@@ -481,12 +543,4 @@ function showError(msg) {
 
 function dismissError() {
     document.getElementById('errorCard').classList.add('hidden');
-}
-
-function formatFileSize(bytes) {
-    if (bytes === 0) return '0 Bytes';
-    const k = 1024;
-    const sizes = ['Bytes', 'KB', 'MB'];
-    const i = Math.floor(Math.log(bytes) / Math.log(k));
-    return parseFloat((bytes / Math.pow(k, i)).toFixed(1)) + ' ' + sizes[i];
 }

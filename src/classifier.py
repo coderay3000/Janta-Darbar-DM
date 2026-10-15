@@ -1,83 +1,49 @@
 """
 Lightweight Multilingual Classifier for Janta Darbar AI.
-Uses pretrained multilingual sentence embeddings (CPU-optimized) to classify
-grievances into Pension, Ration, and Road / Infrastructure.
-Includes graceful fallback if model downloading is unavailable.
+Implements a trainable TF-IDF (Word + Character N-Grams) + Calibrated Linear SVM / Logistic Regression
+baseline supporting Hindi, English, and Hinglish on CPU.
+
+Includes:
+- Serialization/loading of trained model artifact
+- Calibrated probability output
+- Empirical thresholding for Out-of-Scope / low-confidence detection
+- Graceful fallback and auto-training if model artifact is absent
+- Optional multilingual sentence embedding integration if enabled
 """
 
 import os
 import math
 import logging
+from pathlib import Path
 from typing import Dict, Any, List, Optional
 import numpy as np
+import joblib
 
 import config
+from src.preprocessing import clean_text
+from src.lang_utils import normalize_hinglish
 
 logger = logging.getLogger("janta_darbar.classifier")
-
-# Category Anchor Exemplars across Hindi, English, and Hinglish
-CATEGORY_EXEMPLARS = {
-    "Pension": [
-        "मेरी वृद्धावस्था पेंशन नहीं आ रही है बैंक खाते में",
-        "विधवा पेंशन का पैसा पिछले कई महीनों से रुका हुआ है",
-        "दिव्यांग पेंशन आवेदन स्वीकृत नहीं हुआ है",
-        "पेंशन की किस्त जारी नहीं हुई है",
-        "My old age pension has not been credited to bank account",
-        "Widow pension payment is stopped for several months",
-        "Disability pension approval is pending at social welfare office",
-        "Pension amount not received after KYC update",
-        "Meri pension nahi aayi hai pichle char mahine se",
-        "Vridha pension ka paisa bank me nahi aaya",
-        "Vidhwa pension kist band ho gayi hai kripya madad karein",
-        "Pension portal par record verify nahi ho raha hai"
-    ],
-    "Ration": [
-        "राशन डीलर राशन देने से मना कर रहा है कोटेदार",
-        "राशन कार्ड में नाम जोड़ने का आवेदन लंबित है",
-        "कोटेदार द्वारा खाद्यान्न वितरण में घटतौली की जा रही है",
-        "गरीब परिवार को अंत्योदय राशन नहीं मिल रहा है",
-        "Ration card dealer is refusing to distribute grains",
-        "Application for adding new family member to ration card is pending",
-        "Fair price shop dealer is indulging in black marketing and underweighting",
-        "BPL ration quota not distributed for two months",
-        "Ration nahi mil raha hai kotedar anaj nahi de raha",
-        "Ration card banwane ke liye apply kiya tha",
-        "Kotedar paise mangta hai free ration ke liye",
-        "Dealer bolta hai machine biometric fingerprint match nahi ho raha"
-    ],
-    "Road / Infrastructure": [
-        "गांव की मुख्य सड़क पूरी तरह टूट गई है और गड्ढे हो गए हैं",
-        "पुलिया क्षतिग्रस्त होने से आवागमन ठप हो गया है",
-        "सड़क पर जलभराव और नाली का गंदा पानी बह रहा है",
-        "लोक निर्माण विभाग द्वारा सड़क निर्माण कार्य अधूरा छोड़ दिया गया",
-        "Village main road is severely damaged with dangerous potholes",
-        "Bridge culvert collapsed cutting off road connectivity to town",
-        "Road waterlogging and drainage blockage causing traffic obstruction",
-        "Streetlights not working and road maintenance is neglected by PWD",
-        "Gaon ki sadak kharab hai bade bade khadde hain",
-        "Sadak par pulia toot gayi hai ambulance nahi aa pa rahi",
-        "Barish me sadak par pani bhar gaya hai nikalna mushkil hai",
-        "PWD vibhag dwara raste ka nirman nahi karaya ja raha"
-    ]
-}
 
 
 class GrievanceClassifier:
     """
     Multilingual Classifier for Janta Darbar AI with CPU execution and instant caching.
-    Uses Multilingual N-Gram Cosine Embeddings baseline and supports Pretrained Multilingual Transformers.
+    Uses TF-IDF (word + char n-grams) + Calibrated Linear SVM baseline.
     """
     _instance: Optional['GrievanceClassifier'] = None
 
-    def __init__(self, model_name: str = config.MODEL_NAME):
-        self.model_name = model_name
+    def __init__(self, model_artifact_path: Path = config.MODEL_ARTIFACT_PATH):
+        self.model_artifact_path = Path(model_artifact_path)
         self.categories: List[str] = config.CATEGORIES
-        self.model = None
-        self.model_type = "DEMO FALLBACK: multilingual_ngram_similarity_baseline"
-        self.vectorizer = None
-        self.category_centroids: Dict[str, np.ndarray] = {}
-        self._initialize_baseline_vectorizer()
-        self._try_load_transformer()
+        self.pipeline = None
+        self.classes: List[str] = []
+        self.threshold = config.CONFIDENCE_THRESHOLD
+        self.model_type = "TF-IDF (Word+Char n-grams) + Calibrated Linear SVM (CPU)"
+        self.transformer_model = None
+
+        self._load_or_train_baseline()
+        self._try_load_optional_transformer()
 
     @classmethod
     def get_instance(cls) -> 'GrievanceClassifier':
@@ -86,146 +52,150 @@ class GrievanceClassifier:
             cls._instance = cls()
         return cls._instance
 
-    def _initialize_baseline_vectorizer(self):
-        """Initialize multilingual character + word n-gram TF-IDF cosine embedding baseline."""
+    def _load_or_train_baseline(self):
+        """Loads serialized model artifact from disk or trains a fallback pipeline."""
+        if self.model_artifact_path.exists():
+            try:
+                artifact = joblib.load(self.model_artifact_path)
+                self.pipeline = artifact["pipeline"]
+                self.classes = artifact["classes"]
+                self.threshold = artifact.get("threshold", config.CONFIDENCE_THRESHOLD)
+                self.model_type = artifact.get("model_type", self.model_type)
+                logger.info(f"Loaded classifier artifact from {self.model_artifact_path} with {len(self.classes)} classes.")
+                return
+            except Exception as e:
+                logger.warning(f"Failed to load artifact ({e}). Rebuilding baseline...")
+
+        # If artifact not found, run training pipeline
         try:
-            from sklearn.feature_extraction.text import TfidfVectorizer
-            # Combine all exemplars into a corpus
-            corpus = []
-            labels = []
-            for cat, texts in CATEGORY_EXEMPLARS.items():
-                for t in texts:
-                    corpus.append(t)
-                    labels.append(cat)
-
-            # Character + word n-grams capture Devanagari roots, Hinglish phonetic tokens, and English words
-            self.vectorizer = TfidfVectorizer(
-                ngram_range=(1, 3),
-                analyzer="word",
-                lowercase=True,
-                token_pattern=r'(?u)\b\w+\b'
-            )
-            tfidf_matrix = self.vectorizer.fit_transform(corpus).toarray()
-
-            # Compute category centroid vectors
-            for cat in self.categories:
-                indices = [i for i, label in enumerate(labels) if label == cat]
-                if indices:
-                    cat_vecs = tfidf_matrix[indices]
-                    centroid = np.mean(cat_vecs, axis=0)
-                    norm = np.linalg.norm(centroid)
-                    self.category_centroids[cat] = centroid / (norm if norm > 0 else 1.0)
-            logger.info("Multilingual N-Gram baseline initialized successfully.")
+            from training.train import train_model
+            meta = train_model()
+            artifact = joblib.load(self.model_artifact_path)
+            self.pipeline = artifact["pipeline"]
+            self.classes = artifact["classes"]
+            self.threshold = artifact.get("threshold", config.CONFIDENCE_THRESHOLD)
+            self.model_type = artifact.get("model_type", self.model_type)
+            logger.info("Trained and loaded fresh model artifact.")
         except Exception as e:
-            logger.warning(f"Baseline vectorizer initialization failed: {e}")
+            logger.error(f"Auto-training fallback failed: {e}")
 
-    def _try_load_transformer(self):
-        """Try loading sentence-transformers if configured."""
+    def _try_load_optional_transformer(self):
+        """Optional multilingual sentence-transformers loader if explicitly requested and available."""
         if os.getenv("ENABLE_TRANSFORMER_MODEL", "false").lower() == "true":
             try:
                 from sentence_transformers import SentenceTransformer
-                logger.info(f"Loading multilingual model: {self.model_name} on CPU...")
-                self.model = SentenceTransformer(self.model_name, device="cpu")
-                self.model_type = "pretrained_multilingual_transformer"
-                logger.info("Multilingual sentence-transformer loaded successfully.")
+                logger.info(f"Loading optional multilingual transformer: {config.MODEL_NAME} on CPU...")
+                self.transformer_model = SentenceTransformer(config.MODEL_NAME, device="cpu")
+                self.model_type = "Pretrained Multilingual Transformer + Softmax (CPU)"
+                logger.info("Optional sentence-transformer loaded.")
             except Exception as e:
-                logger.warning(f"Could not load SentenceTransformer ({e}). Using multilingual baseline.")
-                self.model = None
+                logger.info(f"SentenceTransformer not active ({e}). Using CPU Calibrated Baseline.")
+                self.transformer_model = None
 
     def predict(self, text: str) -> Dict[str, Any]:
         """
-        Predict grievance category for given text.
+        Predict grievance category for given text with thresholding for out-of-scope / low-confidence detection.
         
         Returns:
         {
             "category": str,
             "confidence": float,
+            "confidence_label": str,
+            "review_status": str,
+            "is_out_of_scope": bool,
             "model_type": str,
-            "all_scores": dict
+            "all_scores": Dict[str, float]
         }
         """
         if not text or not text.strip():
             return {
-                "category": self.categories[0],
-                "confidence": 0.33,
+                "category": config.UNKNOWN_CATEGORY,
+                "confidence": 0.0,
+                "confidence_label": "No Input Provided",
+                "review_status": "Needs Officer Review",
+                "is_out_of_scope": True,
                 "model_type": self.model_type,
-                "all_scores": {cat: 0.33 for cat in self.categories}
+                "all_scores": {cat: 0.0 for cat in self.categories}
             }
 
-        # 1. If Transformer model is active
-        if self.model is not None:
-            try:
-                text_emb = self.model.encode(text, convert_to_numpy=True, normalize_embeddings=True)
-                raw_sims = {}
-                for cat, centroid in self.category_centroids.items():
-                    sim = float(np.dot(text_emb, centroid))
-                    raw_sims[cat] = max(0.01, sim)
+        cleaned = clean_text(text)
+        normalized = normalize_hinglish(cleaned)
 
-                temp = 0.15
-                exp_scores = {c: math.exp(v / temp) for c, v in raw_sims.items()}
-                total_exp = sum(exp_scores.values()) or 1.0
-                all_scores = {c: round(v / total_exp, 4) for c, v in exp_scores.items()}
-                top_cat = max(all_scores, key=all_scores.get)
+        if self.pipeline is not None and len(self.classes) > 0:
+            try:
+                # 1. Feature check: check if input activates vocabulary features
+                features_step = self.pipeline.named_steps.get("features")
+                if features_step is not None:
+                    feat_vec = features_step.transform([normalized])
+                    nnz = feat_vec.nnz
+                    l2_norm = float(np.linalg.norm(feat_vec.data)) if nnz > 0 else 0.0
+
+                    # If text has zero/near-zero overlap with domain vocabulary
+                    if nnz < 2 or l2_norm < 0.15:
+                        return {
+                            "category": config.UNKNOWN_CATEGORY,
+                            "confidence": round(l2_norm, 4),
+                            "confidence_label": "Low Vocabulary Match (< threshold)",
+                            "review_status": "Needs Officer Review",
+                            "is_out_of_scope": True,
+                            "model_type": self.model_type,
+                            "all_scores": {cat: round(1.0 / len(self.categories), 4) for cat in self.categories}
+                        }
+
+                # 2. Predict calibrated probabilities
+                probs = self.pipeline.predict_proba([normalized])[0]
+                class_probs = {cls_name: float(round(p, 4)) for cls_name, p in zip(self.classes, probs)}
+
+                # Top predicted category and probability
+                top_idx = int(np.argmax(probs))
+                top_cat = self.classes[top_idx]
+                top_prob = float(probs[top_idx])
+
+                # 3. Confidence thresholding:
+                # If top probability is below the validated threshold, route to Other / Unknown
+                if top_prob < self.threshold:
+                    all_scores = {c: class_probs.get(c, 0.0) for c in self.categories}
+                    all_scores[config.UNKNOWN_CATEGORY] = round(1.0 - top_prob, 4)
+                    return {
+                        "category": config.UNKNOWN_CATEGORY,
+                        "confidence": round(top_prob, 4),
+                        "confidence_label": "Low Confidence (< threshold)",
+                        "review_status": "Needs Officer Review",
+                        "is_out_of_scope": True,
+                        "model_type": self.model_type,
+                        "all_scores": all_scores
+                    }
+
+                # Construct full category scores map
+                all_scores = {c: class_probs.get(c, 0.0) for c in self.categories}
+                all_scores[config.UNKNOWN_CATEGORY] = round(max(0.0, 1.0 - top_prob), 4)
 
                 return {
                     "category": top_cat,
-                    "confidence": float(all_scores[top_cat]),
+                    "confidence": round(top_prob, 4),
+                    "confidence_label": "Estimated Class Probability",
+                    "review_status": "AI Triage - Review Pending",
+                    "is_out_of_scope": False,
                     "model_type": self.model_type,
                     "all_scores": all_scores
                 }
+
             except Exception as e:
-                logger.warning(f"Transformer predict error: {e}. Falling back to baseline.")
+                logger.error(f"Classifier prediction error: {e}")
 
-        # 2. Multilingual TF-IDF Cosine Baseline
-        if self.vectorizer is not None and self.category_centroids:
-            try:
-                vec = self.vectorizer.transform([text]).toarray()[0]
-                vec_norm = np.linalg.norm(vec)
-                if vec_norm > 0:
-                    vec = vec / vec_norm
-
-                raw_scores = {}
-                for cat, centroid in self.category_centroids.items():
-                    sim = float(np.dot(vec, centroid))
-                    raw_scores[cat] = max(0.05, sim)
-
-                # Heuristic keyword booster for rare terms
-                lower = text.lower()
-                if any(w in lower for w in ["pension", "पेंशन", "वृद्धावस्था", "विधवा", "दिव्यांग", "vridha", "vidhwa", "old age"]):
-                    raw_scores["Pension"] += 0.4
-                if any(w in lower for w in ["ration", "राशन", "कोटेदार", "kotedar", "anaj", "अनाज", "dealer", "bpl", "खाद्यान्न"]):
-                    raw_scores["Ration"] += 0.4
-                if any(w in lower for w in ["road", "sadak", "सड़क", "पुल", "पुलिया", "bridge", "pothole", "khadde", "जलभराव", "pwd"]):
-                    raw_scores["Road / Infrastructure"] += 0.4
-
-                # Calibrated softmax
-                temp = 0.2
-                exp_scores = {c: math.exp(v / temp) for c, v in raw_scores.items()}
-                total_exp = sum(exp_scores.values()) or 1.0
-                all_scores = {c: round(v / total_exp, 4) for c, v in exp_scores.items()}
-                top_cat = max(all_scores, key=all_scores.get)
-
-                return {
-                    "category": top_cat,
-                    "confidence": float(all_scores[top_cat]),
-                    "model_type": self.model_type,
-                    "all_scores": all_scores
-                }
-            except Exception as e:
-                logger.error(f"Baseline predict error: {e}")
-
-        # Fallback uniform
+        # Fallback uniform distribution
         return {
-            "category": self.categories[0],
-            "confidence": 0.33,
+            "category": config.UNKNOWN_CATEGORY,
+            "confidence": 0.0,
+            "confidence_label": "Model Standby Fallback",
+            "review_status": "Needs Officer Review",
+            "is_out_of_scope": True,
             "model_type": self.model_type,
-            "all_scores": {cat: 0.33 for cat in self.categories}
+            "all_scores": {cat: 0.0 for cat in self.categories}
         }
 
 
-# Convenience function matching required interface
 def predict_grievance(text: str) -> Dict[str, Any]:
     """Top-level predict function."""
     classifier = GrievanceClassifier.get_instance()
     return classifier.predict(text)
-

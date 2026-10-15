@@ -1,0 +1,242 @@
+[
+  {
+    "id": "SYNTH-OOS-001",
+    "text": "मुझे अपनी शादी के लिए वर-वधू ढूंढने के लिए एक अच्छा विवाह ब्यूरो चाहिए।",
+    "category": "Other / Unknown",
+    "language": "hindi",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-002",
+    "text": "I want to apply for a tourist visa to Canada and need travel itinerary assistance.",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-003",
+    "text": "Mera Python programming code run nahi ho raha syntax error aa raha hai fix kar do.",
+    "category": "Other / Unknown",
+    "language": "hinglish",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-004",
+    "text": "कल सिनेमा हॉल में कौन सी फिल्म लगी है मुझे टिकट बुक करना है।",
+    "category": "Other / Unknown",
+    "language": "hindi",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-005",
+    "text": "Can you write an essay on artificial intelligence and climate change for my college competition?",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-006",
+    "text": "How do I trade Bitcoin and Ethereum to get 50% guaranteed profit?",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-007",
+    "text": "आज मौसम कैसा रहेगा क्या कल बारिश होगी?",
+    "category": "Other / Unknown",
+    "language": "hindi",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-008",
+    "text": "My online gaming account was banned please restore my PUBG ID.",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-009",
+    "text": "Railway ticket IRCTC website par tatkal confirm nahi hua refund kab aayega?",
+    "category": "Other / Unknown",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-010",
+    "text": "Who won the cricket match yesterday between India and Australia?",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-011",
+    "text": "Hello sir how are you doing today hope you are fine.",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-012",
+    "text": "12345 abc xyz test sample placeholder asdfghjkl.",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-013",
+    "text": "kripya madad karein mujhe bahut zaroorat hai.",
+    "category": "Other / Unknown",
+    "language": "hinglish",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-014",
+    "text": "I need urgent help sir please contact me immediately.",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "High",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-015",
+    "text": "Universities cutoff list for BA admissions has not been declared yet.",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-016",
+    "text": "Mobile recharge plan cost is too high please reduce telecom tariff.",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-017",
+    "text": "Flipkart delivery boy gave me damaged shoes and customer care is not refunding.",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-018",
+    "text": "Meri car ka insurance renewal premium rate badha diya private company ne.",
+    "category": "Other / Unknown",
+    "language": "hinglish",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-019",
+    "text": "Share market me penny stock kaun sa buy karein jisse profit ho sake?",
+    "category": "Other / Unknown",
+    "language": "hinglish",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-020",
+    "text": "Best restaurant for North Indian dinner in town near civil lines?",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-021",
+    "text": "Sir please give me a job in your company I am a graduate looking for employment.",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Medium",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-022",
+    "text": "मुझे घर पर कुत्ता पालने के लिए नगर निगम से लाइसेंस चाहिए या नहीं?",
+    "category": "Other / Unknown",
+    "language": "hindi",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-023",
+    "text": "Amazon parcel misplaced by courier agent please file complaint.",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-024",
+    "text": "Netflix subscription payment deducted twice from debit card bank transaction.",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-025",
+    "text": "Please recommend good English romantic novels for summer reading.",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-026",
+    "text": "Mera YouTube channel monetize nahi ho raha views kam aa rahe hain.",
+    "category": "Other / Unknown",
+    "language": "hinglish",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-027",
+    "text": "What is the formula for calculating compound interest in mathematics?",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-028",
+    "text": "क्या कल सरकारी बैंक खुले रहेंगे या छुट्टी है?",
+    "category": "Other / Unknown",
+    "language": "hindi",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-029",
+    "text": "Where can I download the latest version of Adobe Photoshop software?",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  },
+  {
+    "id": "SYNTH-OOS-030",
+    "text": "I lost my umbrella in the local private gym yesterday.",
+    "category": "Other / Unknown",
+    "language": "english",
+    "urgency": "Low",
+    "dataset_type": "SYNTHETIC DEMONSTRATION DATA (NOT REAL GOVERNMENT RECORDS)"
+  }
+]

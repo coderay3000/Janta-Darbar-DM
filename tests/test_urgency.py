@@ -39,3 +39,10 @@ def test_urgency_routine():
     res = estimate_urgency(routine_sample)
     assert res["priority"] in ["Low", "Medium"]
     assert res["score"] <= 5
+
+
+def test_urgency_negation_not_critical():
+    negated_sample = "The bridge did not collapse; it was just a false rumor in the village."
+    res = estimate_urgency(negated_sample)
+    assert res["priority"] != "Critical"
+    assert res["score"] < 6

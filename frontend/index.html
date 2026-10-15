@@ -20,9 +20,9 @@
                 <div class="brand-titles">
                     <div class="brand-title-row">
                         <h1 class="brand-title">Janta Darbar AI</h1>
-                        <span class="prototype-tag">DAY-1 PROTOTYPE</span>
+                        <span class="prototype-tag">TEXT-ONLY MVP</span>
                     </div>
-                    <p class="brand-subtitle">AI-Assisted Grievance Application Analysis & Recommendation System</p>
+                    <p class="brand-subtitle">AI-Assisted Grievance Application Analysis & Administrative Decision Support System</p>
                 </div>
             </div>
             <div class="officer-session-badge">
@@ -41,84 +41,64 @@
         <section class="advisory-banner">
             <div class="advisory-icon">ℹ️</div>
             <div class="advisory-text">
-                <strong>Decision-Support Advisory:</strong> This AI system assists in optical character recognition, categorization, and preliminary triage. The administrative officer remains the sole statutory authority for all final grievance decisions.
+                <strong>Decision-Support Advisory:</strong> This system assists in text processing, category triage (13 domains), and preliminary verification checklists. The presiding administrative officer remains the sole statutory authority for all official decisions.
             </div>
         </section>
 
-        <!-- Intake Card (Upload / Direct Text / Synthetic Demos) -->
+        <!-- Intake Card (Direct Text / Synthetic Demos) -->
         <section class="card intake-card">
             <div class="tab-nav">
-                <button class="tab-btn active" id="tabUploadBtn" onclick="switchTab('upload')">
-                    📁 Application Upload (OCR)
-                </button>
-                <button class="tab-btn" id="tabTextBtn" onclick="switchTab('text')">
-                    ✍️ Direct Text Mode
+                <button class="tab-btn active" id="tabTextBtn" onclick="switchTab('text')">
+                    ✍️ Grievance Text Input
                 </button>
                 <button class="tab-btn" id="tabSamplesBtn" onclick="switchTab('samples')">
                     📑 Synthetic Demo Applications
                 </button>
             </div>
 
-            <!-- TAB 1: UPLOAD MODE -->
-            <div class="tab-content" id="uploadTabContent">
-                <div class="upload-dropzone" id="dropzone">
-                    <input type="file" id="fileInput" accept=".jpg,.jpeg,.png,.webp,.bmp,.pdf" class="file-input-hidden">
-                    <div class="dropzone-content" id="dropzoneDefault">
-                        <div class="upload-icon-circle">📤</div>
-                        <h3 class="upload-heading">Upload Grievance Application</h3>
-                        <p class="upload-desc">Drag & drop scanned application image (Hindi / English / Hinglish) or click to browse</p>
-                        <div class="format-chips">
-                            <span class="format-chip">JPG</span>
-                            <span class="format-chip">JPEG</span>
-                            <span class="format-chip">PNG</span>
-                            <span class="format-chip">PDF</span>
-                        </div>
-                        <button type="button" class="btn btn-outline" onclick="document.getElementById('fileInput').click()">Browse Application File</button>
-                    </div>
-                    <!-- Selected File State -->
-                    <div class="selected-file-preview hidden" id="selectedFilePreview">
-                        <div class="file-info-row">
-                            <span class="file-icon">📄</span>
-                            <div class="file-meta">
-                                <span class="file-name" id="previewFileName">application.png</span>
-                                <span class="file-size" id="previewFileSize">240 KB</span>
-                            </div>
-                            <button type="button" class="btn-icon-clear" onclick="clearSelectedFile()" title="Remove file">✕</button>
-                        </div>
-                        <div class="image-thumbnail-wrapper" id="thumbnailWrapper">
-                            <img id="imageThumbnail" class="image-thumbnail" alt="Application Preview">
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- TAB 2: DIRECT TEXT MODE -->
-            <div class="tab-content hidden" id="textTabContent">
+            <!-- TAB 1: DIRECT TEXT MODE -->
+            <div class="tab-content" id="textTabContent">
                 <div class="form-group">
-                    <label for="directTextInput" class="form-label">Enter Grievance Text (Hindi, English, or Hinglish):</label>
-                    <textarea id="directTextInput" class="textarea-input" rows="5" placeholder="Example: मेरी वृद्धावस्था पेंशन पिछले 6 महीने से बैंक खाते में नहीं आ रही है... / My pension is delayed... / Gaon ki sadak kharab hai..."></textarea>
+                    <label for="directTextInput" class="form-label">Enter Citizen Grievance Text (Hindi, English, or Hinglish):</label>
+                    <textarea id="directTextInput" class="textarea-input" rows="6" placeholder="Type or paste citizen complaint here... Example: मेरी वृद्धावस्था पेंशन पिछले 4 महीने से बैंक खाते में नहीं आ रही है... / Gaon ka transformer phuk gaya hai pichle ek hafte se bijli nahi aa rahi... / Drinking water pipeline broke on main road... / Dealer ration nahi de raha..."></textarea>
                 </div>
             </div>
 
-            <!-- TAB 3: SYNTHETIC DEMO SAMPLES -->
+            <!-- TAB 2: SYNTHETIC DEMO SAMPLES -->
             <div class="tab-content hidden" id="samplesTabContent">
-                <p class="sample-instruction">Select a pre-configured synthetic grievance application to test immediately:</p>
+                <p class="sample-instruction">Select a pre-configured synthetic grievance application to load into the text console:</p>
                 <div class="sample-grid">
                     <div class="sample-card" onclick="loadSample('pension_hi')">
                         <div class="sample-badge badge-pension">Pension • Hindi</div>
                         <div class="sample-text">"मेरी वृद्धावस्था पेंशन पिछले 6 महीने से बैंक खाते में नहीं आ रही है। कृपया सहायता करें।"</div>
                     </div>
+                    <div class="sample-card" onclick="loadSample('electricity_hinglish')">
+                        <div class="sample-badge badge-electricity">Electricity • Hinglish</div>
+                        <div class="sample-text">"Gaon ka transformer phuk gaya hai pichle ek hafte se bijli nahi aa rahi hai."</div>
+                    </div>
+                    <div class="sample-card" onclick="loadSample('water_hi')">
+                        <div class="sample-badge badge-water">Water Supply • Hindi</div>
+                        <div class="sample-text">"पाइपलाइन में गंदा और बदबूदार पानी आ रहा है, दूषित जल पीने से लोग बीमार पड़ रहे हैं।"</div>
+                    </div>
                     <div class="sample-card" onclick="loadSample('ration_hinglish')">
                         <div class="sample-badge badge-ration">Ration • Hinglish</div>
                         <div class="sample-text">"Dealer ration nahi de raha h. Bolta hai ki server down hai aur fingerprint match nhi ho rha."</div>
                     </div>
-                    <div class="sample-card" onclick="loadSample('road_en')">
-                        <div class="sample-badge badge-road">Road • English</div>
-                        <div class="sample-text">"The main connecting road between the village and district hospital is severely damaged and waterlogged."</div>
-                    </div>
                     <div class="sample-card" onclick="loadSample('road_critical')">
                         <div class="sample-badge badge-critical">Road • Critical</div>
                         <div class="sample-text">"पुलिया टूट जाने के कारण 4 गांवों का संपर्क कट गया है। एम्बुलेंस भी गांव में नहीं आ पा रही है।"</div>
+                    </div>
+                    <div class="sample-card" onclick="loadSample('healthcare_en')">
+                        <div class="sample-badge badge-health">Healthcare • English</div>
+                        <div class="sample-text">"Emergency ward lacks oxygen cylinders and essential life-saving drugs at community health centre."</div>
+                    </div>
+                    <div class="sample-card" onclick="loadSample('police_hi')">
+                        <div class="sample-badge badge-police">Police • Hindi</div>
+                        <div class="sample-text">"थाने में चोरी की तहरीर देने पर भी पुलिस एफआईआर दर्ज नहीं कर रही है और टालमटोल कर रही है।"</div>
+                    </div>
+                    <div class="sample-card" onclick="loadSample('oos_en')">
+                        <div class="sample-badge badge-oos">Out-of-Scope • English</div>
+                        <div class="sample-text">"I want to apply for a tourist visa to Canada and need travel itinerary assistance."</div>
                     </div>
                 </div>
             </div>
@@ -126,7 +106,7 @@
             <!-- Action CTA -->
             <div class="intake-action-row">
                 <button type="button" class="btn btn-primary" id="analyzeBtn" onclick="triggerAnalysis()">
-                    <span class="btn-text">⚡ Analyze Application</span>
+                    <span class="btn-text">⚡ Analyze Grievance</span>
                     <span class="btn-icon">→</span>
                 </button>
                 <button type="button" class="btn btn-secondary" onclick="resetForm()">Reset</button>
@@ -140,33 +120,28 @@
                 <span class="progress-timer" id="progressTimer">0.0s</span>
             </div>
             <div class="pipeline-steps" id="pipelineSteps">
-                <div class="step-item" id="stepUpload">
+                <div class="step-item" id="stepInput">
                     <div class="step-icon">1</div>
-                    <div class="step-label">Uploading application</div>
-                </div>
-                <div class="step-connector"></div>
-                <div class="step-item" id="stepOCR">
-                    <div class="step-icon">2</div>
-                    <div class="step-label">Reading application (OCR)</div>
+                    <div class="step-label">Validating text input</div>
                 </div>
                 <div class="step-connector"></div>
                 <div class="step-item" id="stepNLP">
-                    <div class="step-icon">3</div>
+                    <div class="step-icon">2</div>
                     <div class="step-label">Language & Hinglish Normalization</div>
                 </div>
                 <div class="step-connector"></div>
                 <div class="step-item" id="stepClassify">
-                    <div class="step-icon">4</div>
-                    <div class="step-label">Multilingual Classification</div>
+                    <div class="step-icon">3</div>
+                    <div class="step-label">13-Domain Classification & Thresholding</div>
                 </div>
                 <div class="step-connector"></div>
                 <div class="step-item" id="stepUrgency">
-                    <div class="step-icon">5</div>
+                    <div class="step-icon">4</div>
                     <div class="step-label">Urgency & Priority Scoring</div>
                 </div>
                 <div class="step-connector"></div>
                 <div class="step-item" id="stepRecommend">
-                    <div class="step-icon">6</div>
+                    <div class="step-icon">5</div>
                     <div class="step-label">Preparing Recommendation</div>
                 </div>
             </div>
@@ -187,8 +162,9 @@
             <!-- Results Header Overview -->
             <div class="results-header-bar">
                 <div class="results-header-title">
-                    <h2>Grievance Analysis & Triage Report</h2>
-                    <span class="processing-badge" id="latencyBadge">Processed in 120ms</span>
+                    <h2>Grievance Analysis & Triage Dossier</h2>
+                    <span class="processing-badge" id="latencyBadge">Processed in 120ms (CPU)</span>
+                    <span class="analysis-mode-badge mode-fallback" id="analysisModeBadge">🛡️ Local Deterministic Mode</span>
                 </div>
                 <div class="action-buttons-top">
                     <button class="btn btn-outline-sm" onclick="printReport()">🖨️ Print Dossier</button>
@@ -203,12 +179,46 @@
                     <div class="card metric-card">
                         <div class="metric-header">
                             <span class="metric-title">Grievance Category</span>
-                            <span class="model-type-tag" id="modelTypeTag">Multilingual Transformer</span>
+                            <span class="model-type-tag" id="modelTypeTag">TF-IDF + Calibrated Linear SVM</span>
                         </div>
                         <div class="metric-value-row">
-                            <span class="category-name" id="resCategory">Pension</span>
-                            <div class="confidence-badge" id="resConfidenceBadge">92% Match</div>
+                            <span class="category-name" id="resCategory">Pension / Social Welfare</span>
+                            <div class="confidence-badge" id="resConfidenceBadge">72% Probability</div>
                         </div>
+                        <div class="review-status-row">
+                            <span class="status-indicator-label">Review Status:</span>
+                            <span class="review-status-pill" id="resReviewStatus">AI Triage - Review Pending</span>
+                        </div>
+
+                        <!-- Officer Category Correction / Override Dropdown -->
+                        <div class="category-override-box">
+                            <label class="override-label" for="officerCategorySelect">Officer Category Correction (If Incorrect):</label>
+                            <div class="override-controls">
+                                <select id="officerCategorySelect" class="category-select">
+                                    <option value="">-- Change Category --</option>
+                                    <option value="Pension / Social Welfare">Pension / Social Welfare</option>
+                                    <option value="Ration / Food Supply">Ration / Food Supply</option>
+                                    <option value="Road / Infrastructure">Road / Infrastructure</option>
+                                    <option value="Electricity">Electricity</option>
+                                    <option value="Water Supply">Water Supply</option>
+                                    <option value="Sanitation">Sanitation</option>
+                                    <option value="Healthcare">Healthcare</option>
+                                    <option value="Education">Education</option>
+                                    <option value="Land / Revenue">Land / Revenue</option>
+                                    <option value="Housing">Housing</option>
+                                    <option value="Agriculture">Agriculture</option>
+                                    <option value="Police / Law and Order">Police / Law and Order</option>
+                                    <option value="Transport">Transport</option>
+                                    <option value="Municipal Services">Municipal Services</option>
+                                    <option value="Corruption / Vigilance">Corruption / Vigilance</option>
+                                    <option value="Employment / Skill Development">Employment / Skill Development</option>
+                                    <option value="Other / Unknown">Other / Unknown</option>
+                                </select>
+                                <button type="button" class="btn btn-outline-sm" onclick="applyCategoryCorrection()">Update</button>
+                            </div>
+                            <div id="overrideNotice" class="override-notice hidden"></div>
+                        </div>
+
                         <div class="score-bars" id="scoreBarsContainer">
                             <!-- Populated dynamically -->
                         </div>
@@ -218,10 +228,13 @@
                     <div class="card metric-card">
                         <div class="metric-header">
                             <span class="metric-title">Priority Assessment</span>
-                            <span class="urgency-score-tag" id="urgencyScoreTag">Score: 8/10</span>
+                            <span class="urgency-score-tag" id="urgencyScoreTag">Urgency Score: 8/10</span>
                         </div>
                         <div class="priority-badge-row">
                             <span class="priority-pill priority-high" id="resPriorityPill">HIGH PRIORITY</span>
+                        </div>
+                        <div class="urgency-attribution-note">
+                            Urgency Source: Rule-Based Signal Heuristics (Independent of Category)
                         </div>
                         <div class="urgency-factors-list" id="urgencyFactorsList">
                             <!-- Populated dynamically -->
@@ -230,7 +243,7 @@
 
                     <!-- Routing & SLA Card -->
                     <div class="card routing-card">
-                        <h4 class="card-subtitle">Administrative Routing & SLA</h4>
+                        <h4 class="card-subtitle">Administrative Routing & Indicative SLA</h4>
                         <div class="routing-item">
                             <span class="routing-label">Assigned Department:</span>
                             <span class="routing-value" id="resDepartment">Department of Social Welfare</span>
@@ -240,61 +253,75 @@
                             <span class="routing-value" id="resOfficer">District Social Welfare Officer (DSWO)</span>
                         </div>
                         <div class="routing-item">
-                            <span class="routing-label">Statutory SLA Benchmark:</span>
+                            <span class="routing-label">Indicative Triage Target:</span>
                             <span class="routing-value highlight-sla" id="resSLA">Within 7 Days</span>
                         </div>
                     </div>
 
-                    <!-- Future AI Modules Status -->
+                    <!-- Verified Official Government Portals Card -->
+                    <div class="card portals-card" id="portalsCard">
+                        <div class="metric-header">
+                            <span class="metric-title">Verified Official Portals</span>
+                            <span class="model-type-tag">Curated Registry</span>
+                        </div>
+                        <p class="portal-jurisdiction" style="margin-top: 0.35rem; color: #94a3b8;">
+                            Authentic government grievance intake portals matched for citizen routing (no hallucinated URLs):
+                        </p>
+                        <div class="portal-list" id="officialPortalsList">
+                            <!-- Populated dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- Pipeline Subsystems Status -->
                     <div class="card roadmap-card">
                         <h4 class="card-subtitle">AI Pipeline Subsystems</h4>
                         <div class="subsystem-row">
-                            <span class="subsystem-name">Multilingual OCR (CPU)</span>
-                            <span class="subsystem-status status-active" id="ocrEngineTag">EasyOCR (hi,en)</span>
+                            <span class="subsystem-name">Text Preprocessing & Sanitization</span>
+                            <span class="subsystem-status status-active">Active (CPU)</span>
                         </div>
                         <div class="subsystem-row">
                             <span class="subsystem-name">Hinglish Normalizer</span>
                             <span class="subsystem-status status-active" id="resHinglishStatus">Active</span>
                         </div>
                         <div class="subsystem-row">
+                            <span class="subsystem-name">13-Domain Classifier + Thresholding</span>
+                            <span class="subsystem-status status-active">Active (CPU)</span>
+                        </div>
+                        <div class="subsystem-row">
+                            <span class="subsystem-name">Rule-Based Urgency Engine</span>
+                            <span class="subsystem-status status-active">Active</span>
+                        </div>
+                        <div class="subsystem-row">
                             <span class="subsystem-name">Named Entity Recognition (NER)</span>
-                            <span class="subsystem-status status-stub">Phase 4 Interface Ready</span>
-                        </div>
-                        <div class="subsystem-row">
-                            <span class="subsystem-name">Govt Schemes RAG Vector Store</span>
-                            <span class="subsystem-status status-stub">Phase 5 Scheduled</span>
-                        </div>
-                        <div class="subsystem-row">
-                            <span class="subsystem-name">LLM Response Generation</span>
-                            <span class="subsystem-status status-stub">Phase 6 Scheduled</span>
+                            <span class="subsystem-status status-stub">Interface Stub</span>
                         </div>
                     </div>
                 </div>
 
-                <!-- Column 2: Extracted Text & Officer Action Console -->
+                <!-- Column 2: Grievance Text & Officer Action Console -->
                 <div class="results-col-right">
                     <!-- Text Dossier Card -->
                     <div class="card text-dossier-card">
                         <div class="dossier-header">
                             <div class="dossier-title-row">
-                                <h3 class="card-title">Application Text Dossier</h3>
+                                <h3 class="card-title">Citizen Grievance Text Dossier</h3>
                                 <span class="lang-badge" id="resLanguageBadge">Hindi</span>
                             </div>
                             <div class="text-view-toggle">
-                                <button class="toggle-btn active" id="btnViewExtracted" onclick="toggleTextView('extracted')">Extracted OCR</button>
+                                <button class="toggle-btn active" id="btnViewExtracted" onclick="toggleTextView('extracted')">Original Input</button>
                                 <button class="toggle-btn" id="btnViewNormalized" onclick="toggleTextView('normalized')">Normalized Text</button>
                             </div>
                         </div>
                         <div class="text-box-container">
-                            <pre class="text-box" id="resApplicationText">Extracted grievance content will appear here...</pre>
+                            <pre class="text-box" id="resApplicationText">Grievance content will appear here...</pre>
                         </div>
                     </div>
 
                     <!-- AI Suggested Action Card -->
                     <div class="card recommendation-card">
                         <div class="rec-header">
-                            <div class="rec-badge">AI Suggested Action - Officer Review Required</div>
-                            <span class="rec-source">Rule-Augmented Synthesis</span>
+                            <div class="rec-badge">AI Suggested Action — Officer Review Required</div>
+                            <span class="rec-source">Baseline Domain Knowledge</span>
                         </div>
 
                         <div class="rec-body" id="recBodyDisplay">
@@ -303,7 +330,7 @@
                             </p>
                         </div>
 
-                        <!-- Editable recommendation area (hidden by default) -->
+                        <!-- Editable recommendation area -->
                         <div class="rec-edit-box hidden" id="recEditBox">
                             <label class="form-label">Edit Officer Order / Suggested Action:</label>
                             <textarea id="editActionTextarea" class="textarea-input" rows="3"></textarea>
@@ -315,24 +342,39 @@
 
                         <!-- Verification Checklist -->
                         <div class="verification-section">
-                            <h4 class="checklist-title">Standard Officer Verification Checklist:</h4>
+                            <h4 class="checklist-title">Officer Verification Checklist:</h4>
                             <ul class="checklist" id="resChecklist">
                                 <!-- Populated dynamically -->
                             </ul>
                         </div>
 
+                        <!-- Missing Information / Citizen Proofs Needed (Gemini Insight) -->
+                        <div class="missing-info-card hidden" id="missingInfoCard">
+                            <div class="missing-info-title">
+                                <span>📋 Additional Citizen Proofs / Missing Info Needed:</span>
+                            </div>
+                            <ul class="missing-info-list" id="missingInfoList">
+                                <!-- Populated dynamically -->
+                            </ul>
+                        </div>
+
+                        <!-- Statutory Disclaimer -->
+                        <div class="disclaimer-note" id="resDisclaimer">
+                            AI Suggested Action — Officer Review Required. Presiding officer remains the sole statutory authority. Not an official order or binding legal deadline.
+                        </div>
+
                         <!-- Officer Decision Console -->
                         <div class="officer-decision-area">
-                            <h4 class="decision-heading">Presiding Officer Action:</h4>
+                            <h4 class="decision-heading">Presiding Officer Review:</h4>
                             <div class="decision-buttons">
                                 <button class="btn btn-outline" id="btnEditAction" onclick="enableEditRecommendation()">
-                                    ✏️ Edit Recommendation
+                                    ✏️ Edit Suggested Action
                                 </button>
                                 <button class="btn btn-success" onclick="officerDecision('Approve')">
-                                    ✓ Approve & Route to Department
+                                    ✓ Approve Recommendation (Demo Record)
                                 </button>
                                 <button class="btn btn-danger" onclick="officerDecision('Reject')">
-                                    ✕ Reject / Require Re-filing
+                                    ✕ Require Clarification / Re-filing
                                 </button>
                             </div>
                             <div class="decision-notice hidden" id="decisionNotice">
@@ -348,8 +390,8 @@
     <!-- Footer -->
     <footer class="app-footer">
         <div class="footer-container">
-            <p><strong>Janta Darbar AI</strong> • Day 1 Functional Prototype • Architecture Ready for Multilingual Transformer Fine-Tuning, IndicNER & Govt RAG.</p>
-            <p class="footer-disclaimer">Academic / Demonstration prototype for administrative grievance intake. All statutory decisions rest with the competent administrative officer.</p>
+            <p><strong>Janta Darbar AI</strong> • 13-Domain Grievance Analysis • CPU-Friendly Text-Only MVP.</p>
+            <p class="footer-disclaimer">Educational & demonstration decision-support prototype. Grievance classification models are statistical baselines and cannot guarantee perfect accuracy on all citizen complaints. All official actions require human officer review.</p>
         </div>
     </footer>
 

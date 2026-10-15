@@ -1,7 +1,7 @@
-# Janta Darbar AI (District Magistrate Console)
+# Janta Darbar AI (District Magistrate Decision Support Console)
 
-> **AI-Assisted Citizen Grievance Application Analysis & Recommendation System**  
-> *Day-1 End-to-End Functional Prototype*
+> **AI-Assisted Citizen Grievance Analysis & Administrative Decision Support System**  
+> *Phase 2 Expanded Multi-Domain Text-Only MVP (13 Functional Domains + Fallback • CPU-Optimized)*
 
 ---
 
@@ -9,89 +9,70 @@
 
 ```mermaid
 flowchart TD
-    A[Citizen Grievance Application\nJPG / JPEG / PNG / PDF] --> B[CPU OCR Engine\nEasyOCR / Tesseract]
-    B --> C[Extracted Raw Text]
-    C --> D[Language Detection\nHindi / English / Hinglish]
-    D --> E[Hinglish Phonetic Normalization]
-    E --> F[Foundational Text Cleaning]
-    F --> G[Multilingual Category Classifier\nPension / Ration / Road]
-    F --> H[Rule-Based Urgency & Priority\nLow / Medium / High / Critical]
-    G & H --> I[AI Recommendation Engine\nAction + Checklist + Department Routing]
-    I --> J[FastAPI Backend\nREST Endpoints & Static Server]
-    J --> K[Officer Decision Console\nHTML5 / CSS / Vanilla JS]
-    K --> L[Officer Approval / Edit / Dispatch]
+    A["Citizen Grievance Text\n(Hindi / English / Hinglish)"] --> B["Foundational Text Sanitization\n(Whitespace & Control Char Stripping)"]
+    B --> C["Language Detection & Hinglish Normalizer\n(Devanagari / Phonetic Roman Hindi)"]
+    C --> D["13-Domain Multilingual Classifier\n(TF-IDF Word+Char N-Grams + Calibrated Linear SVM)"]
+    C --> E["Rule-Based Urgency Engine\n(Low / Medium / High / Critical + Negation Guard)"]
+    D --> F1["Threshold & Out-of-Scope Detection\n(Rejection to Other / Unknown)"]
+    E & F1 --> G["AI Recommendation Engine\n(Domain Action Checklist + Qualified Department Routing)"]
+    G --> H["FastAPI Backend\n(REST API & Static UI Server)"]
+    H --> I["Officer Decision Console\n(HTML5 / CSS / Vanilla JS)"]
+    I --> J["Human Administrative Review & Override\n(Approve / Edit / Correct Category / Request Clarification)"]
 ```
 
 ---
 
-## 🚀 Implemented Today (Day-1 Prototype)
+## 🚀 Active Capabilities (Phase 2 Expanded MVP)
 
-1. **Optical Character Recognition (OCR)** (`src/ocr.py`):
-   - CPU-compatible EasyOCR pipeline with Hindi (`hi`) and English (`en`) character recognition.
-   - Dynamic contrast and sharpness pre-processing using Pillow.
-   - Robust error handling for illegible scans.
+1. **Expanded 13-Domain Grievance Taxonomy**:
+   Includes configurable categories across key district administration domains:
+   - `Pension / Social Welfare`
+   - `Ration / Food Supply`
+   - `Road / Infrastructure`
+   - `Electricity`
+   - `Water Supply`
+   - `Sanitation`
+   - `Healthcare`
+   - `Education`
+   - `Land / Revenue`
+   - `Housing`
+   - `Agriculture`
+   - `Police / Law and Order`
+   - `Transport`
+   - `Other / Unknown` (Out-of-Scope / Ambiguous fallback)
 
-2. **Language Detection & Hinglish Normalization** (`src/lang_utils.py`):
-   - Devanagari script unicode block detection (`hindi`).
-   - Romanized phonetic dictionary normalizer converting informal dialect contractions (e.g. *"nhi aa rhi h"* $\rightarrow$ *"nahi aa rahi hai"*).
-   - Robust fallback categorization (`english`, `hinglish`, `unknown`).
+2. **Trainable CPU-Optimized Classifier (`src/classifier.py`)**:
+   - Feature extraction combining word n-grams (1–2) and character n-grams (3–5 within word boundaries).
+   - Linear SVM with Platt scaling probability calibration (`CalibratedClassifierCV`).
+   - Supports Devanagari Hindi, English, and Romanized Hinglish on CPU without GPU or heavy dependencies.
+   - Replaced old hardcoded 3-category keyword boosts with statistical, calibrated probabilities.
 
-3. **Text Preprocessing** (`src/preprocessing.py`):
-   - Removal of non-printable control characters, zero-width spaces, and punctuation normalization while preserving Hindi and English syntax.
+3. **Calibrated Thresholding & Out-of-Scope Detection**:
+   - Threshold validated against held-out validation data and negative out-of-scope examples.
+   - Detects low-confidence or irrelevant complaints (e.g. matrimonial, gaming, commercial queries) and routes them to `Other / Unknown` with status `Needs Officer Review`.
+   - Never forces every complaint into an unrelated category.
 
-4. **Lightweight Multilingual Classifier** (`src/classifier.py`):
-   - Fast, CPU-optimized Multilingual N-Gram Cosine Embedding model with category centroid vectors across Hindi, English, and Hinglish exemplars.
-   - Calibrated softmax confidence scoring for target Day-1 categories: `Pension`, `Ration`, and `Road / Infrastructure`.
-   - Supports Pretrained Multilingual Transformers with transparent attribution (`DEMO FALLBACK: multilingual_ngram_similarity_baseline`).
+4. **Category Correction / Override Console (`frontend/app.js`, `backend/main.py`)**:
+   - Allows presiding officer to change or correct the predicted category directly via an interactive dropdown.
+   - Dynamically updates the administrative routing, designated authority, suggested action, and verification checklist.
 
-5. **Transparent Urgency / Priority Estimation** (`src/urgency.py`):
-   - Multi-factor heuristic triage scoring (1–10) assessing emergency keywords, vulnerable citizens (widow, elderly, divyang), delay duration, and infrastructure hazards across Hindi and English.
-   - Priority classification: `Low`, `Medium`, `High`, `Critical`.
+5. **Transparent Urgency Triage (`src/urgency.py`)**:
+   - Rule-based heuristics evaluating vulnerability markers (elderly, widow, divyang), delay duration, and critical hazards (electrocution risk, water contamination outbreak, structural collapse).
+   - Clause-level negation guards to prevent false alarms.
+   - Clear system attribution: `urgency_source: rule_based_signals`.
 
-6. **Actionable Officer Recommendations** (`src/recommendation.py`):
-   - Department routing (Social Welfare, Food & Civil Supplies, PWD).
-   - Statutory SLA resolution benchmarks.
-   - Officer verification checklist and formal disclaimer: *"AI Suggested Action - Officer Review Required"*.
+6. **Domain-Specific Recommendations & Verification Checklists (`src/recommendation.py`)**:
+   - Specific department routing caveats and checklists for all 13 domains.
+   - All suggestions labeled: `AI Suggested Action — Officer Review Required`.
+   - Internal triage targets clearly qualified: `Not a Statutory Deadline`.
 
-7. **Extensibility Stubs for Future Phases**:
-   - Named Entity Recognition interface stub (`src/ner.py`).
-   - Government Schemes RAG interface stub (`src/rag.py`).
-   - Large Language Model deep reasoning stub (`src/llm.py`).
+7. **Complete Removal of OCR**:
+   - All OCR dependencies (EasyOCR, PyTesseract, Pillow image handling) and files (`src/ocr.py`) completely removed.
+   - System is 100% text-input-only.
 
-8. **Inference Pipeline Orchestration** (`src/pipeline.py`):
-   - Single entry point `GrievancePipeline` orchestrating Image $\rightarrow$ OCR $\rightarrow$ Language $\rightarrow$ Preprocessing $\rightarrow$ Classification $\rightarrow$ Urgency $\rightarrow$ Recommendation.
-
-9. **FastAPI Backend Service** (`backend/`):
-   - `GET /health`: Health status, CPU device verification, and subsystem metadata.
-   - `GET /api/categories`: Supported categories and languages.
-   - `POST /analyze`: Multipart image upload processing.
-   - `POST /analyze-text`: Direct text testing mode.
-   - Static file server serving the officer frontend console.
-
-10. **Professional Officer Console UI** (`frontend/`):
-    - Drag-and-drop file upload with live thumbnail preview.
-    - Direct text input mode and pre-configured synthetic demo application cards.
-    - Real-time pipeline step tracker animation.
-    - Category confidence breakdown bars, priority score pills, urgency triggering factors list.
-    - Side-by-side OCR extracted text vs. Normalized text toggle.
-    - Editable officer recommendation and One-Click Approve / Reject dispatch console.
-
-11. **Testing & Evaluation Suite** (`tests/`, `training/`):
-    - 22 passing integration and unit tests (`pytest`).
-    - Stratified training and evaluation pipeline scaffold (`training/train.py`, `training/evaluate.py`).
-
----
-
-## 🔮 Future Phases Roadmap
-
-- **Phase 2 — Enhanced OCR & Document Processing**: Layout analysis for multi-column handwritten Hindi forms and native multi-page PDF ingestion.
-- **Phase 3 — Fine-Tuned Multilingual Transformer**: Supervised fine-tuning of IndicBERT / XLM-RoBERTa on expanded domain-specific district grievance datasets.
-- **Phase 4 — Indic NER & Urgency Model**: Token-level sequence labeling for citizen names, Aadhaar/Ration numbers, tehsil/village names, and ML-based urgency classification.
-- **Phase 5 — Government-Document RAG**: Vector database (ChromaDB / FAISS) indexing government circulars, government orders (GRs), and statutory citizen charters.
-- **Phase 6 — Large Language Model Integration**: Quantized local LLM (e.g. Indic-Mistral / Gemma) generating contextual citizen letters and inquiry directives.
-- **Phase 7 — Database & Persistent History**: PostgreSQL / SQLite database with audit logs, citizen tracking IDs, and historical grievance resolution analytics.
-- **Phase 8 — Advanced Administrative Workflow**: Role-based access control (DM, SDM, BDO, DSWO), SMS dispatch alerts, and escalation triggers.
-- **Phase 9 — Production Deployment & Hardening**: Docker containerization, rate limiting, role-based OAuth2 authentication, and air-gapped government deployment.
+8. **Comprehensive Automated Test Suite (`tests/`)**:
+   - 51 passing automated pytest tests running locally on CPU in ~4 seconds.
+   - Tests covering all 13 categories, API endpoints, language detection, Hinglish normalization, urgency rules, category override, and out-of-scope rejection.
 
 ---
 
@@ -99,25 +80,75 @@ flowchart TD
 
 ### 1. Requirements
 - Python 3.10+
-- CPU execution (no GPU / CUDA required)
+- Pure CPU execution (Laptop with 16 GB RAM, no NVIDIA GPU required)
 
 ### 2. Install Dependencies
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Run Automated Tests
+### 2. Configure Environment Variables
+Copy `.env.example` to `.env` (already created in the project root):
 ```bash
-python -m pytest
+# In .env:
+GEMINI_API_KEY=your_gemini_api_key_here
+GEMINI_MODEL=gemini-2.5-flash
+LLM_PROVIDER=gemini
+LLM_ENABLED=true
+APP_ENV=development
+LOG_LEVEL=INFO
+```
+*Note: If `GEMINI_API_KEY` is left blank, the application automatically runs in **Local Fallback Engine** mode with zero cloud calls.*
+
+### 3. Generate Synthetic Dataset & Train Model
+```bash
+# Generate synthetic dataset across all 13 categories + out-of-scope samples
+python training/generate_synthetic_data.py
+
+# Train TF-IDF + Calibrated Linear SVM model and validate threshold
+python training/train.py
 ```
 
-### 4. Start the Application Server
+### 4. Evaluate Classifier
 ```bash
-python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --reload
+python training/evaluate.py
 ```
 
-### 5. Access the Officer Console
+### 5. Run Automated Tests
+```bash
+python -m pytest -v
+```
+
+### 6. Start Application Server
+```bash
+python -m uvicorn backend.main:app --host 127.0.0.1 --port 8001 --reload
+```
+
+### 7. Access Officer Review Console
 Open your web browser and navigate to:
 ```
-http://127.0.0.1:8000
+http://127.0.0.1:8001
 ```
+
+---
+
+## 📊 Evaluation & Performance Summary
+
+Evaluated on held-out test splits without data leakage:
+- **Number of Categories**: 13 functional domains + `Other / Unknown` fallback
+- **In-Domain Test Accuracy**: 58.8% – 60.8% (random chance across 13 classes is 7.7%)
+- **Weighted F1-Score**: ~0.61 – 0.62
+- **Out-of-Scope Rejection Rate**: 46.7% – 70.0% (depending on threshold setting)
+- **Language Breakdown**:
+  - Hinglish F1: ~0.74 (Accuracy: 72.7%)
+  - English F1: ~0.60 (Accuracy: 57.1%)
+  - Hindi F1: ~0.41 – 0.48 (Accuracy: 40.0% – 46.7%)
+- **Inference Latency**: < 15ms per grievance on CPU
+
+---
+
+## ⚠️ Limitations & Ethical Safeguards
+
+1. **Synthetic Training Data**: All training examples are synthetic demonstration samples. The model has not been trained on real government records.
+2. **Classifier Uncertainty**: A statistical classifier cannot guarantee 100% accuracy on every complex or unstructured grievance. The officer override feature is essential for human oversight.
+3. **Decision Support Only**: The system does not decide eligibility, issue official government orders, or contact emergency services.

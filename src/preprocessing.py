@@ -1,7 +1,7 @@
 """
 Text preprocessing module for Janta Darbar AI.
-Handles OCR text cleaning, whitespace normalization, language detection,
-and conditional Hinglish normalization.
+Handles citizen text cleaning, whitespace normalization, language detection,
+and conditional Hinglish normalization for text-only input.
 """
 
 import re
@@ -11,7 +11,7 @@ from src.lang_utils import detect_language, normalize_hinglish
 
 def clean_text(raw_text: str) -> str:
     """
-    Perform foundational text sanitation on raw OCR output.
+    Perform foundational text sanitation on raw citizen text input.
     Removes unprintable characters while preserving Hindi (Devanagari) and English text.
     """
     if not raw_text:
@@ -38,7 +38,7 @@ def preprocess_text(raw_text: str) -> Dict[str, Any]:
     Complete end-to-end preprocessing pipeline for an input text.
     
     Flow:
-    raw OCR text
+    raw citizen text
       ↓
     basic cleaning
       ↓

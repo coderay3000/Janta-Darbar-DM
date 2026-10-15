@@ -1,20 +1,19 @@
-# Janta Darbar AI - Dependencies (Day 1 CPU Prototype)
+# Janta Darbar AI - Dependencies (Text-Only CPU MVP)
 
 # Web & API Framework
 fastapi>=0.110.0
 uvicorn[standard]>=0.28.0
 pydantic>=2.6.0
 pydantic-settings>=2.2.0
-python-multipart>=0.0.9
 
-# Numerical & ML (CPU Compatible)
+# Numerical & ML (CPU-Compatible Lightweight Baseline)
 numpy>=1.26.0
 scikit-learn>=1.4.0
-sentence-transformers>=2.6.0
-Pillow>=10.2.0
+pandas>=2.2.0
 
-# OCR (CPU)
-easyocr>=1.7.1
+# LLM Integration (Google GenAI SDK & Groq High-Speed Inference)
+google-genai>=2.31.0
+groq>=1.7.0
 
 # Testing & Utilities
 pytest>=8.0.0
